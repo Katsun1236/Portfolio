@@ -50,10 +50,13 @@
         var shortDesc = escapeHtml(project.short_description || "");
         var tag = escapeHtml(project.tag || "Web App");
         var image = project.image || "https://placehold.co/800x400/E3DECF/1E33C7?text=Projet";
+        var isSvg = image && (image.indexOf(".svg") !== -1);
+        var imgFit = isSvg ? "object-contain p-6" : "object-cover";
+        var bgClass = isSvg ? "bg-[#f8f9f9]" : "bg-[var(--paper-strong)]";
 
         card.innerHTML =
-            '<div class="h-48 relative overflow-hidden bg-[var(--paper-strong)]">' +
-                '<img src="' + escapeHtml(image) + '" alt="' + title + '" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">' +
+            '<div class="h-48 relative overflow-hidden ' + bgClass + '">' +
+                '<img src="' + escapeHtml(image) + '" alt="' + title + '" class="w-full h-full ' + imgFit + ' group-hover:scale-105 transition-transform duration-700">' +
                 '<div class="absolute top-4 right-4 tag-stamp tag-stamp--dev bg-[var(--paper)]">' + tag + '</div>' +
             '</div>' +
             '<div class="p-8">' +
