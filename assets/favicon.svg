@@ -3,7 +3,7 @@
   <g transform="translate(32,32) rotate(45)">
     <rect x="-15" y="-15" width="30" height="30" fill="none" stroke="#E7B27D" stroke-width="1.6"/>
   </g>
-  <text x="50%" y="53%" dy="1" text-anchor="middle" dominant-baseline="central"
+  <text x="50%" y="52%" dy="1" text-anchor="middle" dominant-baseline="central"
         font-family="Georgia, 'Times New Roman', serif" font-weight="700"
-        font-size="20" fill="#E7B27D">C&amp;C</text>
+        font-size="24" fill="#E7B27D">B</text>
 </svg>

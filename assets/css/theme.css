@@ -1,5 +1,5 @@
 :root {
-    /* Click&Craft brand board — tokens kept for compatibility, values remapped */
+    /* B-Impact Studio brand board */
     --paper: #F7F3EE;          /* crème */
     --paper-dim: #EFE8DD;      /* crème dim */
     --paper-strong: #E3D5BE;   /* crème strong */
@@ -190,12 +190,7 @@ a { color: inherit; }
 
 .brand-mark {
     font-family: var(--font-display);
-    letter-spacing: 0;
-    text-transform: none;
-}
-.brand-mark .amp {
-    color: var(--red-deep);
-    font-style: italic;
+    letter-spacing: 0.02em;
 }
 
 .nav-link {

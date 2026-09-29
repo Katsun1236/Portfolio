@@ -40,7 +40,7 @@ exports.handler = async (event, context) => {
       from: process.env.SMTP_FROM,
       to: process.env.CONTACT_EMAIL,
       replyTo: email,
-      subject: `Click&Craft — Message de ${name}`,
+      subject: `B-Impact Studio — Message de ${name}`,
       html: `
         <h2>Nouveau message</h2>
         <p><strong>${name}</strong> (${email})</p>
@@ -55,7 +55,7 @@ exports.handler = async (event, context) => {
     const autoReply = {
       from: process.env.SMTP_FROM,
       to: email,
-      subject: 'Confirmation — Click&Craft Studio',
+      subject: 'Confirmation — B-Impact Studio',
       html: `<h2>Merci ${name} !</h2><p>Nous avons reçu votre message et vous répondrons dans 48h.</p>`
     };
 
