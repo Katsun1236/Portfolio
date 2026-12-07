@@ -1,25 +1,35 @@
-/* Bastien Festor — Design Tokens v2.0 */
+/* Bastien Festor — Design Tokens v2.1 (Or, Blanc & Vert Forêt) */
 :root {
-  /* Surfaces (60%) */
-  --bg-canvas: #F7F4EE;
+  /* Surfaces (Blanc & Crème pur) */
+  --bg-canvas: #FAF8F4;
   --bg-surface: #FFFFFF;
-  --bg-subtle: #EFEAE0;
-  --bg-nav: rgba(247, 244, 238, 0.82);
+  --bg-subtle: #F1EDE4;
+  --bg-nav: rgba(250, 248, 244, 0.86);
 
-  /* Typography & Ink (30%) */
-  --text-primary: #161614;
-  --text-secondary: #54524C;
-  --text-muted: #78756E;
+  /* Vert Forêt (Couleur signature) */
+  --forest: #173826;
+  --forest-mid: #224F37;
+  --forest-soft: #E3EFE8;
+
+  /* Or (Couleur d'accent) */
+  --gold: #C28127;
+  --gold-bright: #E2B366;
+  --gold-soft: #FBF1DF;
+
+  /* Typography & Ink */
+  --text-primary: #14221A;
+  --text-secondary: #48564E;
+  --text-muted: #707D75;
 
   /* Borders */
-  --border-subtle: rgba(22, 22, 20, 0.10);
-  --border-strong: rgba(22, 22, 20, 0.24);
+  --border-subtle: rgba(23, 56, 38, 0.12);
+  --border-strong: rgba(23, 56, 38, 0.28);
 
-  /* Semantic Accents (10%) */
-  --accent-crea: #B46924;
-  --accent-crea-soft: #F5E6D3;
-  --accent-dev: #2F5E3B;
-  --accent-dev-soft: #E1EDE4;
+  /* Semantic Accents */
+  --accent-crea: var(--gold);
+  --accent-crea-soft: var(--gold-soft);
+  --accent-dev: var(--forest);
+  --accent-dev-soft: var(--forest-soft);
   --status-open: #16A34A;
 
   /* Fonts */
@@ -29,7 +39,7 @@
   /* Layout & Radii */
   --container-max: 1152px;
   --gutter: clamp(20px, 4vw, 48px);
-  --section-gap: clamp(80px, 10vw, 136px);
+  --section-gap: clamp(80px, 10vw, 132px);
   --radius-card: 14px;
   --radius-sm: 8px;
   --radius-pill: 9999px;
@@ -41,21 +51,29 @@
 }
 
 html.dark {
-  --bg-canvas: #111110;
-  --bg-surface: #1A1A18;
-  --bg-subtle: #242421;
-  --bg-nav: rgba(17, 17, 16, 0.82);
+  --bg-canvas: #0D1B13;
+  --bg-surface: #13251B;
+  --bg-subtle: #1A3124;
+  --bg-nav: rgba(13, 27, 19, 0.86);
 
-  --text-primary: #F4F1EA;
-  --text-secondary: #B0ADA4;
-  --text-muted: #7A776F;
+  --forest: #E2B366;
+  --forest-mid: #F0CA86;
+  --forest-soft: rgba(226, 179, 102, 0.14);
 
-  --border-subtle: rgba(244, 241, 234, 0.10);
-  --border-strong: rgba(244, 241, 234, 0.24);
+  --gold: #E2B366;
+  --gold-bright: #F0CA86;
+  --gold-soft: rgba(226, 179, 102, 0.16);
 
-  --accent-crea: #E7B27D;
-  --accent-crea-soft: rgba(231, 178, 125, 0.14);
-  --accent-dev: #8BB896;
-  --accent-dev-soft: rgba(139, 184, 150, 0.14);
+  --text-primary: #F7F5F0;
+  --text-secondary: #B9C7BE;
+  --text-muted: #7F9287;
+
+  --border-subtle: rgba(247, 245, 240, 0.12);
+  --border-strong: rgba(226, 179, 102, 0.35);
+
+  --accent-crea: #E2B366;
+  --accent-crea-soft: rgba(226, 179, 102, 0.16);
+  --accent-dev: #86C5A0;
+  --accent-dev-soft: rgba(134, 197, 160, 0.15);
   --status-open: #22C55E;
 }

@@ -13,7 +13,7 @@
   <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
-  <meta name="theme-color" content="#F7F4EE" />
+  <meta name="theme-color" content="#FAF8F4" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.b-impact.be/" />
@@ -78,27 +78,53 @@
 
   <main>
     <section id="about" class="hero">
-      <div class="wrap">
-        <h1 class="hero-title">Bastien Festor</h1>
+      <svg class="hero-topo" viewBox="0 0 1440 820" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M-80 120C140 60 280 220 480 180C680 140 740 -20 980 40C1220 100 1320 260 1520 180" stroke="var(--forest)" stroke-width="1.1"/>
+        <path d="M-80 190C160 130 300 290 500 240C700 190 770 40 1010 100C1250 160 1340 320 1520 250" stroke="var(--forest)" stroke-width="1"/>
+        <path d="M-80 270C180 210 330 360 530 310C730 260 800 110 1040 170C1280 230 1360 390 1520 320" stroke="var(--gold)" stroke-width="1.1"/>
+        <path d="M-80 350C200 290 360 440 560 390C760 340 830 190 1070 250C1310 310 1380 470 1520 400" stroke="var(--forest)" stroke-width="1"/>
+        <path d="M-80 440C210 380 380 530 590 470C800 410 860 270 1100 330C1340 390 1400 540 1520 480" stroke="var(--forest)" stroke-width="1"/>
+        <path d="M-80 530C220 470 400 620 620 550C840 480 890 350 1130 410C1370 470 1420 620 1520 560" stroke="var(--gold)" stroke-width="1.1"/>
+        <path d="M-80 620C230 560 420 710 650 640C880 570 920 440 1160 500C1400 560 1440 700 1520 650" stroke="var(--forest)" stroke-width="1"/>
+        <path d="M-80 710C240 660 440 790 680 730C920 670 960 530 1200 590C1420 650 1460 780 1520 740" stroke="var(--forest)" stroke-width="1"/>
+        <ellipse cx="220" cy="240" rx="180" ry="110" stroke="var(--gold)" stroke-width="1"/>
+        <ellipse cx="220" cy="240" rx="115" ry="68" stroke="var(--forest)" stroke-width="1"/>
+        <ellipse cx="1220" cy="540" rx="220" ry="130" stroke="var(--forest)" stroke-width="1"/>
+        <ellipse cx="1220" cy="540" rx="140" ry="82" stroke="var(--gold)" stroke-width="1"/>
+      </svg>
+      <div class="hero-fade" aria-hidden="true"></div>
 
-        <div class="hero-meta-bar">
-          <span>Designer &amp; Développeur Web</span>
-          <span>Basé à Namur &amp; Hainaut, Belgique</span>
-          <span>Disponible en freelance</span>
+      <div class="wrap">
+        <div class="hero-kicker">
+          <span class="dot" aria-hidden="true"></span>
+          <span>Namur &amp; Hainaut, Belgique &bull; Disponible</span>
         </div>
 
-        <p class="hero-lead">
-          [Je conçois des identités visuelles claires et je développe les sites web rapides qui les portent — du branding sur-mesure à la mise en ligne.]
-        </p>
+        <h1 class="hero-headline">
+          Salut, je suis <span class="hero-name-outline">Bastien</span><br />
+          <span class="hero-role-line">Et je suis <span class="hero-dynamic" id="hero-dynamic">Développeur Web.</span></span>
+        </h1>
+
+        <div class="toolkit-wrap">
+          <span class="toolkit-label">Toolkit</span>
+          <div class="toolkit-row" aria-label="Outils principaux">
+            <span class="tool-chip is-crea"><i class="fa-solid fa-pen-nib"></i> Ai</span>
+            <span class="tool-chip is-crea"><i class="fa-solid fa-wand-magic-sparkles"></i> Ps</span>
+            <span class="tool-chip is-crea"><i class="fa-brands fa-figma"></i> Figma</span>
+            <span class="tool-chip"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="tool-chip"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+            <span class="tool-chip"><i class="fa-brands fa-js"></i> JS</span>
+            <span class="tool-chip"><i class="fa-brands fa-react"></i> React</span>
+            <span class="tool-chip"><i class="fa-solid fa-wind"></i> Tailwind</span>
+            <span class="tool-chip"><i class="fa-solid fa-cloud"></i> Cloudflare</span>
+          </div>
+        </div>
 
         <div class="hero-cta-row">
-          <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> Disponible</span>
-          <a href="#projects" class="link-underlined">Voir les projets <span aria-hidden="true">&nearr;</span></a>
+          <a href="#projects" class="btn-primary">
+            Voir mes projets <i class="fa-solid fa-arrow-down"></i>
+          </a>
           <a href="/contact.html" class="link-underlined">Me contacter <span aria-hidden="true">&nearr;</span></a>
-        </div>
-
-        <div class="hero-portrait-wrap">
-          <img src="/assets/uploads/IMG_20241030_110052_490.webp" alt="Portrait de Bastien Festor" />
         </div>
       </div>
     </section>
@@ -121,18 +147,19 @@
       </div>
     </section>
 
-    <section id="approach" class="section-block">
+    <section id="approach" class="section-block section-forest">
       <div class="wrap">
         <h2 class="section-mega">Parcours</h2>
 
         <div class="approach-grid">
           <div>
-            <h3 class="approach-lead">Une double casquette, un seul interlocuteur.</h3>
+            <img src="/assets/uploads/IMG_20241030_110052_490.webp" alt="Portrait de Bastien Festor" class="approach-portrait" />
+            <h3 class="approach-lead">Une double casquette, <strong>un seul interlocuteur</strong>.</h3>
             <p class="approach-text">
               Étudiant à la Haute École Albert Jacquard (HEAJ) de Namur et indépendant en parallèle, j’accompagne des PME, artisans et porteurs de projets en Belgique et en France.
             </p>
             <p class="approach-text">
-              Avoir une bonne idée ne suffit pas : il faut une image cohérente qui inspire confiance dès le premier regard, et un site léger, accessible et optimisé pour Google.
+              Avoir une bonne idée ne suffit pas : il faut une identité visuelle cohérente qui inspire confiance dès le premier regard, et un site rapide, propre et bien référencé sur Google.
             </p>
           </div>
 
@@ -296,12 +323,13 @@
       var icon = document.getElementById("theme-icon");
       var burger = document.getElementById("burger-btn");
       var drawer = document.getElementById("mobile-drawer");
+      var dynEl = document.getElementById("hero-dynamic");
 
       function syncThemeIcon() {
         var isDark = document.documentElement.classList.contains("dark");
         if (icon) icon.className = isDark ? "fa-solid fa-sun" : "fa-solid fa-moon";
         var meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) meta.setAttribute("content", isDark ? "#111110" : "#F7F4EE");
+        if (meta) meta.setAttribute("content", isDark ? "#0D1B13" : "#FAF8F4");
       }
 
       syncThemeIcon();
@@ -330,6 +358,24 @@
             burger.setAttribute("aria-expanded", "false");
           });
         });
+      }
+
+      if (dynEl && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        var roles = [
+          "Développeur Web.",
+          "Designer Graphique.",
+          "Créateur d'Identités.",
+          "Toujours en train d'apprendre."
+        ];
+        var idx = 0;
+        setInterval(function () {
+          dynEl.classList.add("is-changing");
+          setTimeout(function () {
+            idx = (idx + 1) % roles.length;
+            dynEl.textContent = roles[idx];
+            dynEl.classList.remove("is-changing");
+          }, 220);
+        }, 2600);
       }
     })();
   </script>
