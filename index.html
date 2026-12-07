@@ -1,279 +1,337 @@
-
 <!DOCTYPE html>
-<html lang="fr" class="scroll-smooth">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>B-Impact Studio | Agence Web & Design Graphique Namur — Sites Vitrines React, Supabase</title>
-    <meta name="description" content="B-Impact Studio, agence web Namur spécialisée en développement React/Supabase et identité graphique. Sites vitrines SEO, landing pages conversion, communication stratégique pour PME & indépendants.">
-    <meta name="keywords" content="B-Impact Studio, agence web Namur, développement React, Supabase, sites vitrines, landing pages, identité visuelle, communication stratégique, freelance web, design graphique, Hainaut, Belgique, développeur full-stack, Tailwind CSS">
-    <meta name="author" content="B-Impact Studio">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://www.b-impact.be/">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bastien Festor — Designer &amp; Développeur Web | Namur, Belgique</title>
+  <meta name="description" content="Bastien Festor, designer graphique et développeur web freelance à Namur &amp; Hainaut (Belgique). Identité visuelle, sites vitrines rapides, landing pages et SEO local." />
+  <meta name="author" content="Bastien Festor" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.b-impact.be/" />
 
-    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
-    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#F7F4EE" />
 
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.b-impact.be/">
-    <meta property="og:title" content="B-Impact Studio | Sites web, identité visuelle & communication">
-    <meta property="og:description" content="Sites vitrines, applications web, identité graphique et communication, pensés ensemble plutôt qu'en silos.">
-    <meta property="og:image" content="https://www.b-impact.be/assets/og-image.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:locale" content="fr_FR">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@b_impact_studio">
-    <meta name="twitter:title" content="B-Impact Studio | Agence Web & Design Namur">
-    <meta name="twitter:description" content="Agence créative & technique. Sites vitrines, apps web, identité graphique.">
-    <meta name="twitter:image" content="https://www.b-impact.be/assets/og-image.jpg">
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.b-impact.be/" />
+  <meta property="og:title" content="Bastien Festor — Designer &amp; Développeur Web" />
+  <meta property="og:description" content="Identités visuelles et sites web sur-mesure conçus ensemble pour PME, indépendants et projets digitaux." />
+  <meta property="og:image" content="https://www.b-impact.be/assets/uploads/gervais-partners-site-vitrine-b2b.webp" />
+  <meta property="og:locale" content="fr_BE" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lato:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-    <link rel="stylesheet" href="/assets/css/theme.css">
-    <meta name="theme-color" content="#C98F52">
-    <meta name="google-site-verification" content="VOTRE_CODE_GOOGLE_ICI">
-    <link rel="canonical" href="https://www.b-impact.be/">
-    <link rel="manifest" href="/site.webmanifest">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <link rel="manifest" href="/site.webmanifest">
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bastien Festor — Designer &amp; Développeur Web" />
+  <meta name="twitter:description" content="Identités visuelles et sites web sur-mesure à Namur, Belgique." />
+  <meta name="twitter:image" content="https://www.b-impact.be/assets/uploads/gervais-partners-site-vitrine-b2b.webp" />
 
-    
-    <script
-         async src="https://www.googletagmanager.com/gtag/js?id=GTM-NSTM84XV">
-    </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="/assets/css/theme.css" />
 
-    <script>
-     window.dataLayer = window.dataLayer || [];
-     function gtag(){dataLayer.push(arguments);}
-     gtag('js', new Date());
-     gtag('config', 'GTM-NSTM84XV');
-    </script>
-
+  <script>
+    (function () {
+      var saved = localStorage.getItem("bf-theme");
+      var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (saved === "dark" || (!saved && prefersDark)) {
+        document.documentElement.classList.add("dark");
+      }
+    })();
+  </script>
 </head>
-<body class="antialiased" data-page="index">
+<body>
 
-    <canvas id="grain-field" aria-hidden="true"></canvas>
-    <div class="registration-marks" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <header class="site-nav" id="site-nav">
+    <div class="wrap nav-inner">
+      <a href="#about" class="brand-mark">BASTIEN FESTOR<span class="brand-dot">.</span></a>
 
-    <nav class="site-nav fixed top-0 w-full z-50 py-5 px-6 md:px-12 flex justify-between items-center">
-        <a href="/" class="brand-mark text-xl md:text-2xl tracking-tight uppercase relative z-50">
-            B-IMPACT<span class="text-[var(--red)]">.</span>
-        </a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#about">À propos</a>
+        <a href="#projects">Projets</a>
+        <a href="#approach">Parcours</a>
+        <a href="#skills">Compétences</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-        <div class="hidden md:flex gap-8 font-semibold text-sm tracking-wider uppercase font-title">
-            <a href="/" class="nav-link active">Accueil</a>
-            <a href="/communication.html" class="nav-link">Créa & Com</a>
-            <a href="/developpement.html" class="nav-link">Développement</a>
-            <a href="/about.html" class="nav-link">Studio</a>
-            <a href="/contact.html" class="nav-link">Contact</a>
-        </div>
-
-        <button type="button" id="mobile-menu-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden text-2xl text-[var(--ink)] cursor-pointer relative z-50 bg-transparent border-0">
-            <i class="fa-solid fa-bars"></i>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Changer de thème">
+          <i class="fa-solid fa-moon" id="theme-icon"></i>
         </button>
-    </nav>
-
-    <div id="mobile-menu" class="fixed top-0 left-0 w-full h-screen z-40 transform translate-x-full transition-transform duration-300 flex flex-col justify-center items-center gap-8 text-2xl font-title uppercase">
-        <a href="/">Accueil</a>
-        <a href="/communication.html">Créa & Com</a>
-        <a href="/developpement.html">Développement</a>
-        <a href="/about.html">Studio</a>
-        <a href="/contact.html">Contact</a>
+        <button type="button" class="burger-btn" id="burger-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <main class="flex-grow w-full">
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="Menu mobile">
+    <a href="#about">À propos</a>
+    <a href="#projects">Projets</a>
+    <a href="#approach">Parcours</a>
+    <a href="#skills">Compétences</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-        <section class="flex flex-col justify-center items-center text-center px-4 min-h-screen pt-28 pb-16">
-            <div class="ticket mb-10 rounded-lg">
-                <div class="ticket-row">
-                    <div class="ticket-item">
-                        <span class="ticket-label">Studio</span>
-                        <span class="ticket-value">Sites · Graphisme · Com</span>
-                    </div>
-                    <div class="ticket-item">
-                        <span class="ticket-label">Basé à</span>
-                        <span class="ticket-value">Namur & Hainaut</span>
-                    </div>
-                    <div class="ticket-item">
-                        <span class="ticket-label">Fondé par</span>
-                        <span class="ticket-value">Bastien Festor</span>
-                    </div>
-                </div>
-            </div>
+  <main>
+    <section id="about" class="hero">
+      <div class="wrap">
+        <h1 class="hero-title">Bastien Festor</h1>
 
-            <h1 data-cms="hero_title" class="stamp font-display text-4xl sm:text-6xl md:text-7xl lg:text-8xl mb-6 leading-[0.95] uppercase">
-                Agence Web & Design Graphique à Namur — Sites Vitrines, React & Communication
-            </h1>
-
-            <div class="flex flex-col md:flex-row gap-4 md:gap-6 mb-10 items-center">
-                <span data-cms="hero_sub_crea" class="tag-stamp tag-stamp--crea text-sm">
-                    Identité & Communication
-                </span>
-                <span data-cms="hero_sub_dev" class="tag-stamp tag-stamp--dev text-sm font-mono">
-                    &lt;Développement Web/&gt;
-                </span>
-            </div>
-
-            <p data-cms="hero_desc" class="max-w-2xl text-[var(--ink-soft)] text-lg leading-relaxed mb-12">
-                Un seul <strong>studio de création et développement web</strong> pour concevoir votre image et construire le site qui la porte. Identité visuelle, communication et développement web, pensés ensemble plutôt qu'en silos.
-            </p>
-
-            <div class="flex flex-col sm:flex-row gap-5">
-                <a href="/contact.html" data-cms="btn_devis" class="btn-ink">
-                    Demander un devis
-                </a>
-            </div>
-
-            <div class="mt-16 animate-bounce cursor-pointer opacity-60" onclick="document.getElementById('expertise').scrollIntoView({behavior: 'smooth'})">
-                <span class="text-[10px] font-mono text-[var(--ink-faint)] uppercase tracking-widest block mb-2">Scroll</span>
-                <i class="fa-solid fa-arrow-down text-[var(--ink-faint)]"></i>
-            </div>
-        </section>
-
-        <section id="expertise" class="max-w-6xl mx-auto px-6 py-24">
-            <div class="text-center mb-16">
-                <h2 data-cms="adn_title" class="stamp-sm text-3xl md:text-5xl uppercase mb-4">Deux domaines d'expertise combinés</h2>
-                <p data-cms="adn_desc" class="text-[var(--ink-soft)] text-lg max-w-2xl mx-auto">Chaque projet a besoin d'une <strong>image forte et d'un site performant</strong> qui la sert vraiment. B-Impact Studio fait les deux, sans passer le relais entre prestataires.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <a href="/communication.html" class="group panel p-10 relative overflow-hidden">
-                    <span class="tag-stamp tag-stamp--crea mb-6 inline-flex">Créa & Com</span>
-                    <i class="fa-solid fa-pen-nib text-3xl text-[var(--red-deep)] mb-6 block"></i>
-                    <h3 class="text-2xl mb-4 uppercase tracking-wide">Identité Visuelle & Communication Stratégique</h3>
-                    <ul 
-                        class="list-disc ml-5 text-sm">
-                        <li>Branding et identité visuelle</li>
-                        <li>Stratégie de communication digitale</li>
-                        <li>Animation de communautés</li> 
-                    </ul>
-                    <p class="text-[var(--ink-soft)] leading-relaxed mb-8">Stratégie de marque, identité visuelle, animation de communautés et gestion d'événements. L'image qui fera reconnaître votre projet au premier coup d'œil.</p>
-                    <span class="text-[var(--red-deep)] font-mono text-sm flex items-center gap-2 group-hover:gap-4 transition-all">Explorer les créations <i class="fa-solid fa-arrow-right"></i></span>
-                </a>
-
-                <a href="/developpement.html" class="group panel p-10 relative overflow-hidden">
-                    <span class="tag-stamp tag-stamp--dev mb-6 inline-flex">Développement</span>
-                    <i class="fa-solid fa-code text-3xl text-[var(--blue-deep)] mb-6 block"></i>
-                    <h3 class="text-2xl mb-4 uppercase tracking-wide font-mono">Développement Web Modern (React, Supabase)</h3>
-                    <ul 
-                        class="list-disc ml-5 text-sm">
-                        <li>Sites vitrines optimisés SEO</li>
-                        <li>Applications web sur React.js</li>
-                        <li>Landing pages orientées conversion</li>
-                    </ul>
-                    <p class="text-[var(--ink-soft)] leading-relaxed mb-8">Sites vitrines optimisés SEO, landing pages orientées conversion et applications web sur mesure. Les fondations techniques de vos idées.</p>
-                    <span class="text-[var(--blue-deep)] font-mono text-sm flex items-center gap-2 group-hover:gap-4 transition-all">Inspecter le code <i class="fa-solid fa-arrow-right"></i></span>
-                </a>
-            </div>
-        </section>
-
-        <section class="max-w-5xl mx-auto px-6 pb-24">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div>
-                    <div class="mark mb-4"></div>
-                    <h3 class="text-sm font-title uppercase tracking-widest mb-2">01 — Cadrer</h3>
-                    <p class="text-sm text-[var(--ink-soft)] leading-relaxed">On part de votre activité réelle : qui vous adressez, ce que vous vendez, ce qui doit changer.</p>
-                </div>
-                <div>
-                    <div class="mark mb-4"></div>
-                    <h3 class="text-sm font-title uppercase tracking-widest mb-2">02 — Créer & Coder</h3>
-                    <p class="text-sm text-[var(--ink-soft)] leading-relaxed">Identité visuelle et site avancent de front, pour que le design et le code racontent la même histoire.</p>
-                </div>
-                <div>
-                    <div class="mark mb-4"></div>
-                    <h3 class="text-sm font-title uppercase tracking-widest mb-2">03 — Livrer</h3>
-                    <p class="text-sm text-[var(--ink-soft)] leading-relaxed">Un site en ligne, optimisé SEO, et une charte graphique que vous pouvez réutiliser partout.</p>
-                </div>
-            </div>
-        </section>
-
-        <div class="press-strip py-5 mb-20">
-            <div class="press-strip-track font-mono text-sm tracking-widest uppercase items-center gap-8 flex">
-                <span>Identité de marque</span><i class="fa-solid fa-star text-[8px] text-[var(--red)]"></i>
-                <span>React.js</span><i class="fa-solid fa-star text-[8px] text-[var(--blue)]"></i>
-                <span>Tailwind CSS</span><i class="fa-solid fa-star text-[8px] text-[var(--blue)]"></i>
-                <span>Communication digitale</span><i class="fa-solid fa-star text-[8px] text-[var(--red)]"></i>
-                <span>SEO Local</span><i class="fa-solid fa-star text-[8px] text-[var(--blue)]"></i>
-                <span>Photoshop / Illustrator</span><i class="fa-solid fa-star text-[8px] text-[var(--red)]"></i>
-                <span>Supabase</span><i class="fa-solid fa-star text-[8px] text-[var(--blue)]"></i>
-                <span>Gestion de communauté</span><i class="fa-solid fa-star text-[8px] text-[var(--red)]"></i>
-                <span>Identité de marque</span><i class="fa-solid fa-star text-[8px] text-[var(--red)]"></i>
-                <span>React.js</span><i class="fa-solid fa-star text-[8px] text-[var(--blue)]"></i>
-                <span>Tailwind CSS</span><i class="fa-solid fa-star text-[8px] text-[var(--blue)]"></i>
-                <span>Communication digitale</span><i class="fa-solid fa-star text-[8px] text-[var(--red)]"></i>
-                <span>SEO Local</span><i class="fa-solid fa-star text-[8px] text-[var(--blue)]"></i>
-            </div>
+        <div class="hero-meta-bar">
+          <span>Designer &amp; Développeur Web</span>
+          <span>Basé à Namur &amp; Hainaut, Belgique</span>
+          <span>Disponible en freelance</span>
         </div>
 
-    </main>
+        <p class="hero-lead">
+          [Je conçois des identités visuelles claires et je développe les sites web rapides qui les portent — du branding sur-mesure à la mise en ligne.]
+        </p>
 
-    <footer class="site-footer">
-        © 2026 B-Impact Studio — Bastien Festor
-    </footer>
+        <div class="hero-cta-row">
+          <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> Disponible</span>
+          <a href="#projects" class="link-underlined">Voir les projets <span aria-hidden="true">&nearr;</span></a>
+          <a href="/contact.html" class="link-underlined">Me contacter <span aria-hidden="true">&nearr;</span></a>
+        </div>
 
-   <script type="application/ld+json">
+        <div class="hero-portrait-wrap">
+          <img src="/assets/uploads/IMG_20241030_110052_490.webp" alt="Portrait de Bastien Festor" />
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-block">
+      <div class="wrap">
+        <h2 class="section-mega">Projets</h2>
+
+        <div class="filter-bar">
+          <div class="filter-group" role="tablist" aria-label="Filtrer les projets">
+            <button type="button" class="filter-btn is-active" data-filter="ALL">TOUS</button>
+            <button type="button" class="filter-btn" data-filter="Dev">[Web]</button>
+            <button type="button" class="filter-btn" data-filter="Créa">[Design]</button>
+          </div>
+          <span class="filter-count" id="filter-count"></span>
+        </div>
+
+        <div class="featured-wrap" id="featured-project"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="approach" class="section-block">
+      <div class="wrap">
+        <h2 class="section-mega">Parcours</h2>
+
+        <div class="approach-grid">
+          <div>
+            <h3 class="approach-lead">Une double casquette, un seul interlocuteur.</h3>
+            <p class="approach-text">
+              Étudiant à la Haute École Albert Jacquard (HEAJ) de Namur et indépendant en parallèle, j’accompagne des PME, artisans et porteurs de projets en Belgique et en France.
+            </p>
+            <p class="approach-text">
+              Avoir une bonne idée ne suffit pas : il faut une image cohérente qui inspire confiance dès le premier regard, et un site léger, accessible et optimisé pour Google.
+            </p>
+          </div>
+
+          <div class="exp-list">
+            <div class="exp-item">
+              <div>
+                <h4 class="exp-title">Développement Web &amp; Sites Vitrines</h4>
+                <p class="exp-sub">Sites vitrines rapides, landing pages orientées conversion, optimisation SEO local et déploiement sur Cloudflare Pages.</p>
+              </div>
+              <span class="exp-date">2024 — Présent</span>
+            </div>
+            <div class="exp-item">
+              <div>
+                <h4 class="exp-title">Identité Visuelle &amp; Design Print</h4>
+                <p class="exp-sub">Logos, brandboards, cartes de visite, flyers et direction artistique pour indépendants et événements.</p>
+              </div>
+              <span class="exp-date">2024 — Présent</span>
+            </div>
+            <div class="exp-item">
+              <div>
+                <h4 class="exp-title">Haute École Albert Jacquard (HEAJ)</h4>
+                <p class="exp-sub">Formation en création web, communication digitale et développement front-end à Namur.</p>
+              </div>
+              <span class="exp-date">Namur, BE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-block">
+      <div class="wrap">
+        <h2 class="section-mega">Compétences</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon skill-icon--dev"><i class="fa-brands fa-html5"></i></div>
+            <div><span class="skill-name">HTML5 / CSS3 / JS</span><span class="skill-cat">Front-End</span></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon skill-icon--dev"><i class="fa-solid fa-wind"></i></div>
+            <div><span class="skill-name">Tailwind CSS</span><span class="skill-cat">UI Styling</span></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon skill-icon--dev"><i class="fa-brands fa-react"></i></div>
+            <div><span class="skill-name">React / Next.js</span><span class="skill-cat">Applications</span></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon skill-icon--dev"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <div><span class="skill-name">SEO Local &amp; Technique</span><span class="skill-cat">Visibilité</span></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon skill-icon--dev"><i class="fa-solid fa-cloud"></i></div>
+            <div><span class="skill-name">Cloudflare Pages &amp; Git</span><span class="skill-cat">Déploiement</span></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon skill-icon--crea"><i class="fa-solid fa-pen-nib"></i></div>
+            <div><span class="skill-name">Illustrator</span><span class="skill-cat">Logos &amp; Vectoriel</span></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon skill-icon--crea"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <div><span class="skill-name">Photoshop</span><span class="skill-cat">Retouche &amp; Visuels</span></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon skill-icon--crea"><i class="fa-brands fa-figma"></i></div>
+            <div><span class="skill-name">Figma / UI Design</span><span class="skill-cat">Maquettage</span></div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon skill-icon--crea"><i class="fa-solid fa-layer-group"></i></div>
+            <div><span class="skill-name">Identité &amp; Print</span><span class="skill-cat">Brandboards</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-block">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 class="section-mega" style="margin-bottom: 16px;">Contact</h2>
+          <p class="approach-text" style="margin-bottom: 24px;">
+            Un projet de site vitrine, d’identité visuelle ou une collaboration ? Discutons-en directement.
+          </p>
+          <a href="/contact.html" class="btn-primary">
+            Démarrer un projet <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="contact-meta">
+          <div>
+            <span class="contact-label">Localisation</span>
+            <span>Namur &amp; Hainaut, Belgique</span>
+          </div>
+          <div>
+            <span class="contact-label">E-mail direct</span>
+            <a href="mailto:contact@b-impact.be" class="contact-email">contact@b-impact.be</a>
+          </div>
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/bastien-festor-927277349" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+            <a href="https://github.com/Katsun1236" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+            <a href="https://www.instagram.com/_bastien_f/" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 Bastien Festor — Designer &amp; Développeur Web</span>
+      <span>Namur, Belgique</span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" aria-label="Fermer la fenêtre">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-thumbs" id="modal-thumbs"></div>
+      <div class="modal-body">
+        <span class="tag-badge" id="modal-tag"></span>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-stack" id="modal-stack"></div>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="modal-link"></a>
+      </div>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-   "@id": "https://www.b-impact.be/",
-    "name": "B-Impact Studio",
+    "@type": "Person",
+    "@id": "https://www.b-impact.be/",
+    "name": "Bastien Festor",
+    "jobTitle": "Designer Graphique & Développeur Web",
     "url": "https://www.b-impact.be/",
-    "image": "https://www.b-impact.be/assets/og-image.jpg",
-  "logo": {
-     "@type": "ImageObject",
-     "url": "https://www.b-impact.be/assets/favicon.svg",
-     "width": 256,
-     "height": 256
-   },
-    "founder": { 
-      "@type": "Person", 
-      "name": "Bastien Festor",
-    "url": "https://www.b-impact.be/about.html"
-    },
-    "areaServed": { 
-      "@type": "Place", 
-      "name": "Namur & Hainaut, Belgique",
-     "geo": {
-       "@type": "GeoShape",
-       "addressCountry": "BE"
-     }
-    },
+    "image": "https://www.b-impact.be/assets/uploads/IMG_20241030_110052_490.webp",
     "email": "mailto:contact@b-impact.be",
-   "serviceType": ["Web Design", "Web Development", "Graphic Design", "Communication"],
-   "knowsAbout": ["React.js", "Supabase", "Tailwind CSS", "WordPress", "SEO", "UX Design", "Branding"],
-   "sameAs": [
-     "https://www.linkedin.com/in/bastien-festor-927277349",
-    "https://www.instagram.com/_bastien_f/"
-   ],
-   "aggregateRating": {
-     "@type": "AggregateRating",
-     "@comment": ""
-   }
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Namur",
+      "addressCountry": "BE"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/bastien-festor-927277349",
+      "https://github.com/Katsun1236",
+      "https://www.instagram.com/_bastien_f/"
+    ]
   }
   </script>
 
-    <script src="/assets/js/cms.js"></script>
-    <script src="/assets/js/mobile-menu.js"></script>
-    <script src="/assets/js/grain.js"></script>
-    <script>
-        if (window.netlifyIdentity) {
-            window.netlifyIdentity.on("init", function (user) {
-                if (!user) {
-                    window.netlifyIdentity.on("login", function () {
-                        document.location.href = "/admin/";
-                    });
-                }
-            });
-        }
-    </script>
+  <script src="/assets/js/projects.js"></script>
+  <script>
+    (function () {
+      var nav = document.getElementById("site-nav");
+      var toggle = document.getElementById("theme-toggle");
+      var icon = document.getElementById("theme-icon");
+      var burger = document.getElementById("burger-btn");
+      var drawer = document.getElementById("mobile-drawer");
+
+      function syncThemeIcon() {
+        var isDark = document.documentElement.classList.contains("dark");
+        if (icon) icon.className = isDark ? "fa-solid fa-sun" : "fa-solid fa-moon";
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", isDark ? "#111110" : "#F7F4EE");
+      }
+
+      syncThemeIcon();
+
+      if (toggle) {
+        toggle.addEventListener("click", function () {
+          document.documentElement.classList.toggle("dark");
+          var isDark = document.documentElement.classList.contains("dark");
+          localStorage.setItem("bf-theme", isDark ? "dark" : "light");
+          syncThemeIcon();
+        });
+      }
+
+      window.addEventListener("scroll", function () {
+        if (nav) nav.classList.toggle("is-scrolled", window.scrollY > 16);
+      }, { passive: true });
+
+      if (burger && drawer) {
+        burger.addEventListener("click", function () {
+          var open = drawer.classList.toggle("is-open");
+          burger.setAttribute("aria-expanded", String(open));
+        });
+        drawer.querySelectorAll("a").forEach(function (a) {
+          a.addEventListener("click", function () {
+            drawer.classList.remove("is-open");
+            burger.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

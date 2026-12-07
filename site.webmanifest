@@ -1,12 +1,11 @@
 {
-  "name": "B-Impact Studio",
-  "short_name": "B-Impact",
-  "description": "Agence web et design graphique à Namur. Sites vitrines, applications React, identité visuelle.",
+  "name": "Bastien Festor — Designer & Développeur Web",
+  "short_name": "Bastien Festor",
+  "description": "Designer graphique et développeur web freelance à Namur, Belgique.",
   "start_url": "https://www.b-impact.be/",
   "display": "standalone",
-  "background_color": "#F7F3EE",
-  "theme_color": "#C98F52",
-  "orientation": "portrait-primary",
+  "background_color": "#F7F4EE",
+  "theme_color": "#161614",
   "icons": [
     {
       "src": "/assets/favicon.svg",
@@ -18,22 +17,6 @@
       "src": "/assets/apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png"
-    }
-  ],
-  "screenshots": [
-    {
-      "src": "/assets/og-image.jpg",
-      "sizes": "540x720",
-      "type": "image/jpeg",
-      "purpose": "any"
-    }
-  ],
-  "categories": ["business", "productivity"],
-  "screenshots_mobile": [
-    {
-      "src": "/assets/og-image.jpg",
-      "sizes": "540x720",
-      "type": "image/jpeg"
     }
   ]
 }

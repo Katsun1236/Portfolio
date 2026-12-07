@@ -1,4 +1,7 @@
 (function () {
+    var allProjects = [];
+    var activeFilter = "ALL";
+
     function escapeHtml(str) {
         if (typeof str !== "string") return "";
         var div = document.createElement("div");
@@ -11,164 +14,219 @@
         return stack.split(",").map(function (s) { return s.trim(); }).filter(Boolean);
     }
 
-    function renderCreaCard(project) {
-        var card = document.createElement("div");
-        card.className = "panel overflow-hidden hover:border-[var(--line-strong)] transition-all duration-300 group cursor-pointer hover:-translate-y-1";
-        card.dataset.slug = project.slug;
+    function isDev(project) {
+        return project.category === "Dev";
+    }
 
-        var icon = project.icon || "fa-star";
+    function renderFeatured(project) {
+        var el = document.createElement("article");
+        el.className = "project-featured";
+        el.setAttribute("tabindex", "0");
+        el.setAttribute("role", "button");
+        el.setAttribute("aria-label", "Ouvrir le projet " + project.title);
+
         var tag = escapeHtml(project.tag || project.category);
         var title = escapeHtml(project.title);
-        var shortDesc = escapeHtml(project.short_description || "");
+        var hasLink = project.link && project.link !== "#";
 
-        var preview = project.image
-            ? '<img src="' + escapeHtml(project.image) + '" alt="' + title + '" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">'
-            : '<i class="fa-solid ' + escapeHtml(icon) + ' text-5xl text-[var(--red-deep)] opacity-70 group-hover:opacity-100 transition-opacity"></i>';
-        var gradientClass = project.gradient ? 'bg-gradient-to-br ' + escapeHtml(project.gradient) : 'bg-[var(--paper-strong)]';
-        var linkLabel = project.link_label ? escapeHtml(project.link_label) : 'Voir le projet';
-
-        card.innerHTML =
-            '<div class="h-48 relative overflow-hidden flex items-center justify-center ' + gradientClass + '">' +
-                preview +
-                '<div class="absolute top-4 right-4 tag-stamp tag-stamp--crea bg-[var(--paper)]">' + tag + '</div>' +
-            '</div>' +
-            '<div class="p-8">' +
-                '<h3 class="text-xl font-title font-extrabold mb-2">' + title + '</h3>' +
-                '<p class="text-sm text-[var(--ink-soft)] mb-6 line-clamp-2">' + shortDesc + '</p>' +
-                '<span class="text-[var(--red-deep)] text-sm font-mono flex items-center gap-2 group-hover:gap-4 transition-all">' + linkLabel + ' <i class="fa-solid fa-arrow-right"></i></span>' +
+        el.innerHTML =
+            '<img src="' + escapeHtml(project.image) + '" alt="' + title + '" loading="eager">' +
+            '<div class="project-featured-overlay">' +
+                '<h3 class="project-featured-title">' + title + '</h3>' +
+                '<div class="project-featured-meta">' +
+                    '<span class="tag-badge tag-badge--glass">' + tag + '</span>' +
+                    (hasLink ? '<a href="' + escapeHtml(project.link) + '" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" aria-label="Visiter ' + title + '"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>' : '') +
+                '</div>' +
             '</div>';
 
-        return card;
+        el.addEventListener("click", function () { openModal(project); });
+        el.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                openModal(project);
+            }
+        });
+        return el;
     }
 
-    function renderDevCard(project) {
-        var card = document.createElement("div");
-        card.className = "panel overflow-hidden hover:border-[var(--line-strong)] transition-all duration-300 group cursor-pointer hover:-translate-y-1";
-        card.dataset.slug = project.slug;
+    function renderCard(project) {
+        var el = document.createElement("article");
+        el.className = "project-card";
+        el.setAttribute("tabindex", "0");
+        el.setAttribute("role", "button");
+        el.setAttribute("aria-label", "Voir le détail de " + project.title);
 
         var title = escapeHtml(project.title);
-        var shortDesc = escapeHtml(project.short_description || "");
-        var tag = escapeHtml(project.tag || "Web App");
-        var image = project.image || "https://placehold.co/800x400/E3DECF/1E33C7?text=Projet";
-        var isSvg = image && (image.indexOf(".svg") !== -1);
-        var imgFit = isSvg ? "object-contain p-6" : "object-cover";
-        var bgClass = isSvg ? "bg-[#f8f9f9]" : "bg-[var(--paper-strong)]";
+        var desc = escapeHtml(project.short_description || "");
+        var tag = escapeHtml(project.tag || project.category);
+        var badgeClass = isDev(project) ? "tag-badge--dev" : "tag-badge--crea";
+        var hasLink = project.link && project.link !== "#";
+        var linkLabel = escapeHtml(project.link_label || (isDev(project) ? "Visiter" : "Voir"));
 
-        card.innerHTML =
-            '<div class="h-48 relative overflow-hidden ' + bgClass + '">' +
-                '<img src="' + escapeHtml(image) + '" alt="' + title + '" class="w-full h-full ' + imgFit + ' group-hover:scale-105 transition-transform duration-700">' +
-                '<div class="absolute top-4 right-4 tag-stamp tag-stamp--dev bg-[var(--paper)]">' + tag + '</div>' +
+        el.innerHTML =
+            '<div class="project-thumb">' +
+                '<img src="' + escapeHtml(project.image) + '" alt="' + title + '" loading="lazy">' +
+                '<div class="project-hover-veil">' + desc + '</div>' +
             '</div>' +
-            '<div class="p-8">' +
-                '<h3 class="text-xl font-title font-extrabold mb-2 font-mono">' + title + '</h3>' +
-                '<p class="text-sm text-[var(--ink-soft)] mb-6 line-clamp-2">' + shortDesc + '</p>' +
-                '<span class="text-[var(--blue-deep)] text-sm font-mono flex items-center gap-2 group-hover:gap-4 transition-all">&gt;_ Voir l\'appli <i class="fa-solid fa-arrow-right"></i></span>' +
+            '<div class="project-head">' +
+                '<h3 class="project-title">' + title + '</h3>' +
+                '<span class="tag-badge ' + badgeClass + '">' + tag + '</span>' +
+            '</div>' +
+            '<p class="project-desc">' + desc + '</p>' +
+            '<div class="project-actions">' +
+                '<span>Étude de cas &rarr;</span>' +
+                (hasLink ? '<a href="' + escapeHtml(project.link) + '" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">' + linkLabel + ' <i class="fa-solid fa-arrow-up-right-from-square"></i></a>' : '') +
             '</div>';
 
-        return card;
+        el.addEventListener("click", function () { openModal(project); });
+        el.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                openModal(project);
+            }
+        });
+        return el;
     }
 
-    function fillModal(project, theme) {
+    function openModal(project) {
         var modal = document.getElementById("project-modal");
         if (!modal) return;
 
+        var imgEl = document.getElementById("modal-img");
+        var thumbsEl = document.getElementById("modal-thumbs");
+        var tagEl = document.getElementById("modal-tag");
         var titleEl = document.getElementById("modal-title");
         var descEl = document.getElementById("modal-desc");
-        var tagEl = document.getElementById("modal-tag");
-        var toolsEl = document.getElementById("modal-tools");
+        var stackEl = document.getElementById("modal-stack");
         var linkEl = document.getElementById("modal-link");
 
-        if (titleEl) titleEl.textContent = project.title;
-        if (descEl) descEl.textContent = project.description || project.short_description || "";
-        if (tagEl) {
-            tagEl.textContent = project.tag || project.category;
-            tagEl.className = "tag-stamp " + (theme === "dev" ? "tag-stamp--dev" : "tag-stamp--crea");
+        var gallery = Array.isArray(project.gallery) && project.gallery.length
+            ? project.gallery
+            : (project.image ? [project.image] : []);
+
+        if (imgEl && gallery[0]) {
+            imgEl.src = gallery[0];
+            imgEl.alt = project.title;
         }
 
-        if (toolsEl) {
-            toolsEl.innerHTML = "";
+        if (thumbsEl) {
+            thumbsEl.innerHTML = "";
+            if (gallery.length > 1) {
+                gallery.forEach(function (src, idx) {
+                    var btn = document.createElement("button");
+                    btn.type = "button";
+                    btn.className = "modal-thumb-btn" + (idx === 0 ? " is-active" : "");
+                    btn.innerHTML = '<img src="' + escapeHtml(src) + '" alt="Aperçu ' + (idx + 1) + '">';
+                    btn.addEventListener("click", function () {
+                        if (imgEl) imgEl.src = src;
+                        thumbsEl.querySelectorAll(".modal-thumb-btn").forEach(function (b) { b.classList.remove("is-active"); });
+                        btn.classList.add("is-active");
+                    });
+                    thumbsEl.appendChild(btn);
+                });
+            }
+        }
+
+        if (tagEl) {
+            tagEl.textContent = project.tag || project.category;
+            tagEl.className = "tag-badge " + (isDev(project) ? "tag-badge--dev" : "tag-badge--crea");
+        }
+        if (titleEl) titleEl.textContent = project.title;
+        if (descEl) descEl.textContent = project.description || project.short_description || "";
+
+        if (stackEl) {
+            stackEl.innerHTML = "";
             parseStack(project.stack).forEach(function (tool) {
                 var span = document.createElement("span");
-                span.className = "px-3 py-1 bg-[var(--paper-dim)] border border-[var(--line)] rounded-full text-xs font-mono text-[var(--ink-soft)]";
+                span.className = "stack-pill";
                 span.textContent = tool;
-                toolsEl.appendChild(span);
+                stackEl.appendChild(span);
             });
         }
 
         if (linkEl) {
             var hasLink = project.link && project.link !== "#";
             linkEl.href = hasLink ? project.link : "#";
-            linkEl.style.pointerEvents = hasLink ? "auto" : "none";
-            linkEl.style.opacity = hasLink ? "1" : "0.5";
-            linkEl.innerHTML = hasLink
-                ? (theme === "dev" ? "Lancer l'application" : "Visiter le site en ligne") + " <i class=\"fa-solid fa-arrow-up-right-from-square\"></i>"
-                : "En cours <i class=\"fa-solid fa-spinner fa-spin\"></i>";
+            linkEl.style.display = hasLink ? "inline-flex" : "none";
+            linkEl.innerHTML = escapeHtml(project.link_label || "Voir en ligne") + ' <i class="fa-solid fa-arrow-up-right-from-square"></i>';
         }
 
-        modal.classList.add("active");
+        modal.classList.add("is-open");
+        modal.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
     }
 
-    function setupModal() {
+    function closeModal() {
         var modal = document.getElementById("project-modal");
         if (!modal) return;
+        modal.classList.remove("is-open");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+    }
 
-        var closeBtn = modal.querySelector(".modal-close");
-        if (closeBtn) {
-            closeBtn.addEventListener("click", function () {
-                modal.classList.remove("active");
-                document.body.style.overflow = "auto";
-            });
+    function renderAll() {
+        var featuredWrap = document.getElementById("featured-project");
+        var gridWrap = document.getElementById("projects-grid");
+        var countEl = document.getElementById("filter-count");
+        if (!gridWrap) return;
+
+        var filtered = allProjects.filter(function (p) {
+            if (activeFilter === "ALL") return true;
+            return p.category === activeFilter;
+        });
+
+        if (countEl) {
+            countEl.textContent = filtered.length + " projet" + (filtered.length > 1 ? "s" : "");
         }
 
-        modal.addEventListener("click", function (e) {
-            if (e.target === modal) {
-                modal.classList.remove("active");
-                document.body.style.overflow = "auto";
+        if (featuredWrap) {
+            featuredWrap.innerHTML = "";
+            var feat = filtered.find(function (p) { return p.featured; });
+            if (feat && activeFilter === "ALL") {
+                featuredWrap.style.display = "block";
+                featuredWrap.appendChild(renderFeatured(feat));
+                filtered = filtered.filter(function (p) { return p.slug !== feat.slug; });
+            } else {
+                featuredWrap.style.display = "none";
             }
+        }
+
+        gridWrap.innerHTML = "";
+        filtered.forEach(function (p) {
+            gridWrap.appendChild(renderCard(p));
         });
     }
 
-    window.ProjectsLoader = {
-        load: function (options) {
-            var container = document.getElementById(options.containerId);
-            if (!container) return;
-
-            var category = options.category;
-            var theme = options.theme || "crea";
-            var renderCard = theme === "dev" ? renderDevCard : renderCreaCard;
-            var projects = [];
-
-            setupModal();
-
-            fetch("/content/projects.json")
-                .then(function (response) {
-                    if (!response.ok) throw new Error("Projets introuvables");
-                    return response.json();
-                })
-                .then(function (data) {
-                    container.innerHTML = "";
-                    projects = (data.projects || []).filter(function (p) {
-                        return p.category === category;
-                    });
-
-                    if (projects.length === 0) {
-                        container.innerHTML = '<p class="text-[var(--ink-faint)] font-mono col-span-full text-center py-8">Aucun projet pour le moment.</p>';
-                        return;
-                    }
-
-                    projects.forEach(function (project) {
-                        var card = renderCard(project);
-                        card.addEventListener("click", function () {
-                            fillModal(project, theme);
-                        });
-                        container.appendChild(card);
-                    });
-                })
-                .catch(function (err) {
-                    console.error(err);
-                    container.innerHTML = '<p class="text-[var(--red-deep)] font-mono col-span-full border border-[var(--line-strong)] p-4 rounded bg-[var(--paper-dim)] text-center">Impossible de charger les projets.</p>';
-                });
+    document.addEventListener("DOMContentLoaded", function () {
+        var modal = document.getElementById("project-modal");
+        if (modal) {
+            var closeBtn = modal.querySelector(".modal-close");
+            if (closeBtn) closeBtn.addEventListener("click", closeModal);
+            modal.addEventListener("click", function (e) {
+                if (e.target === modal) closeModal();
+            });
+            document.addEventListener("keydown", function (e) {
+                if (e.key === "Escape" && modal.classList.contains("is-open")) closeModal();
+            });
         }
-    };
+
+        document.querySelectorAll("[data-filter]").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                activeFilter = btn.getAttribute("data-filter");
+                document.querySelectorAll("[data-filter]").forEach(function (b) { b.classList.remove("is-active"); });
+                btn.classList.add("is-active");
+                renderAll();
+            });
+        });
+
+        fetch("/content/projects.json")
+            .then(function (res) { return res.json(); })
+            .then(function (data) {
+                allProjects = data.projects || [];
+                renderAll();
+            })
+            .catch(function (err) {
+                console.error("Erreur chargement projets:", err);
+            });
+    });
 })();

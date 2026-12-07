@@ -1,0 +1,61 @@
+/* Bastien Festor — Design Tokens v2.0 */
+:root {
+  /* Surfaces (60%) */
+  --bg-canvas: #F7F4EE;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EFEAE0;
+  --bg-nav: rgba(247, 244, 238, 0.82);
+
+  /* Typography & Ink (30%) */
+  --text-primary: #161614;
+  --text-secondary: #54524C;
+  --text-muted: #78756E;
+
+  /* Borders */
+  --border-subtle: rgba(22, 22, 20, 0.10);
+  --border-strong: rgba(22, 22, 20, 0.24);
+
+  /* Semantic Accents (10%) */
+  --accent-crea: #B46924;
+  --accent-crea-soft: #F5E6D3;
+  --accent-dev: #2F5E3B;
+  --accent-dev-soft: #E1EDE4;
+  --status-open: #16A34A;
+
+  /* Fonts */
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Radii */
+  --container-max: 1152px;
+  --gutter: clamp(20px, 4vw, 48px);
+  --section-gap: clamp(80px, 10vw, 136px);
+  --radius-card: 14px;
+  --radius-sm: 8px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 360ms;
+}
+
+html.dark {
+  --bg-canvas: #111110;
+  --bg-surface: #1A1A18;
+  --bg-subtle: #242421;
+  --bg-nav: rgba(17, 17, 16, 0.82);
+
+  --text-primary: #F4F1EA;
+  --text-secondary: #B0ADA4;
+  --text-muted: #7A776F;
+
+  --border-subtle: rgba(244, 241, 234, 0.10);
+  --border-strong: rgba(244, 241, 234, 0.24);
+
+  --accent-crea: #E7B27D;
+  --accent-crea-soft: rgba(231, 178, 125, 0.14);
+  --accent-dev: #8BB896;
+  --accent-dev-soft: rgba(139, 184, 150, 0.14);
+  --status-open: #22C55E;
+}
