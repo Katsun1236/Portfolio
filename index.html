@@ -95,36 +95,16 @@
       <div class="hero-fade" aria-hidden="true"></div>
 
       <div class="wrap">
-        <div class="hero-kicker">
-          <span class="dot" aria-hidden="true"></span>
-          <span>Namur &amp; Hainaut, Belgique &bull; Disponible</span>
-        </div>
-
         <h1 class="hero-headline">
           Salut, je suis <span class="hero-name-outline">Bastien</span><br />
-          <span class="hero-role-line">Et je suis <span class="hero-dynamic" id="hero-dynamic">Développeur Web.</span></span>
+          <span class="hero-role-line">Et je suis <span class="hero-dynamic is-gold" id="hero-dynamic">toujours en train d'apprendre.</span></span>
         </h1>
 
         <div class="toolkit-wrap">
           <span class="toolkit-label">Toolkit</span>
-          <div class="toolkit-row" aria-label="Outils principaux">
-            <span class="tool-chip is-crea"><i class="fa-solid fa-pen-nib"></i> Ai</span>
-            <span class="tool-chip is-crea"><i class="fa-solid fa-wand-magic-sparkles"></i> Ps</span>
-            <span class="tool-chip is-crea"><i class="fa-brands fa-figma"></i> Figma</span>
-            <span class="tool-chip"><i class="fa-brands fa-html5"></i> HTML</span>
-            <span class="tool-chip"><i class="fa-brands fa-css3-alt"></i> CSS</span>
-            <span class="tool-chip"><i class="fa-brands fa-js"></i> JS</span>
-            <span class="tool-chip"><i class="fa-brands fa-react"></i> React</span>
-            <span class="tool-chip"><i class="fa-solid fa-wind"></i> Tailwind</span>
-            <span class="tool-chip"><i class="fa-solid fa-cloud"></i> Cloudflare</span>
+          <div class="toolkit-icons" aria-label="Outils principaux">
+            <img src="https://skillicons.dev/icons?i=ps,ai,figma,html,css,js,react,tailwind,cloudflare,github&perline=10" alt="Photoshop, Illustrator, Figma, HTML, CSS, JavaScript, React, Tailwind CSS, Cloudflare, GitHub" loading="eager" />
           </div>
-        </div>
-
-        <div class="hero-cta-row">
-          <a href="#projects" class="btn-primary">
-            Voir mes projets <i class="fa-solid fa-arrow-down"></i>
-          </a>
-          <a href="/contact.html" class="link-underlined">Me contacter <span aria-hidden="true">&nearr;</span></a>
         </div>
       </div>
     </section>
@@ -362,20 +342,25 @@
 
       if (dynEl && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         var roles = [
-          "Développeur Web.",
-          "Designer Graphique.",
-          "Créateur d'Identités.",
-          "Toujours en train d'apprendre."
+          { text: "un créatif.", gold: false, delay: 420 },
+          { text: "un designer.", gold: false, delay: 420 },
+          { text: "un développeur.", gold: false, delay: 420 },
+          { text: "un solutionneur.", gold: false, delay: 420 },
+          { text: "toujours en train d'apprendre.", gold: true, delay: 2400 }
         ];
-        var idx = 0;
-        setInterval(function () {
+        var idx = roles.length - 1;
+        function nextRole() {
+          idx = (idx + 1) % roles.length;
+          var item = roles[idx];
           dynEl.classList.add("is-changing");
           setTimeout(function () {
-            idx = (idx + 1) % roles.length;
-            dynEl.textContent = roles[idx];
+            dynEl.textContent = item.text;
+            dynEl.classList.toggle("is-gold", item.gold);
             dynEl.classList.remove("is-changing");
-          }, 220);
-        }, 2600);
+            setTimeout(nextRole, item.delay);
+          }, 95);
+        }
+        setTimeout(nextRole, 1800);
       }
     })();
   </script>

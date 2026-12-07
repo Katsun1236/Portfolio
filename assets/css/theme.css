@@ -221,25 +221,31 @@ html.dark .hero-name-outline {
 
 .hero-dynamic {
   display: inline-block;
-  color: var(--gold);
+  color: var(--forest);
   border-bottom: 4px solid var(--forest);
   padding-bottom: 2px;
-  min-width: 12ch;
-  transition: opacity 220ms ease, transform 220ms var(--ease-out);
+  min-width: 11ch;
+  transition: opacity 90ms ease, transform 90ms var(--ease-out), color 120ms ease, border-color 120ms ease;
 }
 
 html.dark .hero-dynamic {
-  color: var(--gold-bright);
-  border-bottom-color: var(--gold);
+  color: #FAF8F4;
+  border-bottom-color: #FAF8F4;
+}
+
+.hero-dynamic.is-gold,
+html.dark .hero-dynamic.is-gold {
+  color: #D4962A;
+  border-bottom-color: #D4962A;
 }
 
 .hero-dynamic.is-changing {
   opacity: 0;
-  transform: translateY(6px);
+  transform: translateY(4px);
 }
 
 .toolkit-wrap {
-  margin: 32px auto 34px;
+  margin: 34px auto 0;
 }
 
 .toolkit-label {
@@ -250,39 +256,27 @@ html.dark .hero-dynamic {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--text-muted);
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
-.toolkit-row {
-  display: inline-flex;
+.toolkit-icons {
+  display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px;
-  max-width: 520px;
-}
-
-.tool-chip {
-  display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 7px 12px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-surface);
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 600;
-  color: var(--text-primary);
-  transition: border-color var(--dur-fast) ease, transform var(--dur-fast) ease;
+  gap: 10px;
 }
 
-.tool-chip:hover {
-  border-color: var(--gold);
+.toolkit-icons img {
+  height: 38px;
+  width: auto;
+  border-radius: 8px;
+  transition: transform var(--dur-fast) ease;
+}
+
+.toolkit-icons img:hover {
   transform: translateY(-2px);
 }
-
-.tool-chip i { color: var(--forest); }
-.tool-chip.is-crea i { color: var(--gold); }
 
 .hero-cta-row {
   display: flex;
