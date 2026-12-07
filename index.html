@@ -342,11 +342,11 @@
 
       if (dynEl && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         var roles = [
-          { text: "un créatif.", gold: false, delay: 420 },
-          { text: "un designer.", gold: false, delay: 420 },
-          { text: "un développeur.", gold: false, delay: 420 },
-          { text: "un solutionneur.", gold: false, delay: 420 },
-          { text: "toujours en train d'apprendre.", gold: true, delay: 2400 }
+          { text: "un créatif.", gold: false, delay: 220 },
+          { text: "un designer.", gold: false, delay: 220 },
+          { text: "un développeur.", gold: false, delay: 220 },
+          { text: "un solutionneur.", gold: false, delay: 220 },
+          { text: "toujours en train d'apprendre.", gold: true, delay: 3200 }
         ];
         var idx = roles.length - 1;
         function nextRole() {
@@ -358,9 +358,9 @@
             dynEl.classList.toggle("is-gold", item.gold);
             dynEl.classList.remove("is-changing");
             setTimeout(nextRole, item.delay);
-          }, 95);
+          }, 55);
         }
-        setTimeout(nextRole, 1800);
+        setTimeout(nextRole, 2200);
       }
     })();
   </script>
