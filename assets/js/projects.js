@@ -16,8 +16,10 @@
         return stack.split(",").map(function (s) { return s.trim(); }).filter(Boolean);
     }
 
-    function isDev(project) {
-        return project.category === "Dev";
+    function badgeClassFor(project) {
+        if (project.category === "Dev") return "tag-badge--dev";
+        if (project.category === "Tech") return "tag-badge--tech";
+        return "tag-badge--crea";
     }
 
     function renderFeatured(project) {
@@ -65,13 +67,17 @@
         var title = escapeHtml(project.title);
         var desc = escapeHtml(project.short_description || "");
         var tag = escapeHtml(project.tag || project.category);
-        var badgeClass = isDev(project) ? "tag-badge--dev" : "tag-badge--crea";
+        var badgeClass = badgeClassFor(project);
         var hasLink = project.link && project.link !== "#";
         var hasGithub = project.github && project.github !== "#";
+        var icon = escapeHtml(project.icon || "fa-cube");
+        var thumbHtml = project.image
+            ? '<img src="' + escapeHtml(project.image) + '" alt="' + title + '" loading="lazy">'
+            : '<div class="project-thumb-cover"><i class="fa-solid ' + icon + '"></i><strong>' + title + '</strong><span>' + tag + '</span></div>';
 
         el.innerHTML =
             '<div class="project-thumb">' +
-                '<img src="' + escapeHtml(project.image) + '" alt="' + title + '" loading="lazy">' +
+                thumbHtml +
                 '<div class="project-hover-veil">' + desc + '</div>' +
             '</div>' +
             '<div class="project-head">' +
@@ -111,9 +117,15 @@
             ? project.gallery
             : (project.image ? [project.image] : []);
 
-        if (imgEl && gallery[0]) {
-            imgEl.src = gallery[0];
-            imgEl.alt = project.title;
+        var mediaWrap = modal.querySelector(".modal-media");
+        if (mediaWrap) {
+            if (imgEl && gallery[0]) {
+                mediaWrap.style.display = "block";
+                imgEl.src = gallery[0];
+                imgEl.alt = project.title;
+            } else {
+                mediaWrap.style.display = "none";
+            }
         }
 
         if (thumbsEl) {
@@ -136,7 +148,7 @@
 
         if (tagEl) {
             tagEl.textContent = project.tag || project.category;
-            tagEl.className = "tag-badge " + (isDev(project) ? "tag-badge--dev" : "tag-badge--crea");
+            tagEl.className = "tag-badge " + badgeClassFor(project);
         }
         if (titleEl) titleEl.textContent = project.title;
         if (descEl) descEl.textContent = project.description || project.short_description || "";

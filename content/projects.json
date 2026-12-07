@@ -15,10 +15,21 @@
       "link_label": "Visiter le site"
     },
     {
+      "slug": "village-3d-belge",
+      "title": "Village Belge 3D — Tilia",
+      "category": "Tech",
+      "tag": "3D · Environnement",
+      "short_description": "Modélisation et mise en scène 3D d'un village belge complet (église, pavés, véhicules et bâtiment Tilia).",
+      "description": "Création d'un environnement 3D complet inspiré d'un village belge : modélisation architecturale de l'église, des maisons en brique, de la place pavée, du mobilier urbain, des véhicules et intégration du bâtiment Tilia sous éclairage naturel.",
+      "image": "/assets/uploads/village-3d-tilia.jpg",
+      "stack": "Modélisation 3D, Level Design, Texturing, Éclairage",
+      "link_label": "Aperçu 3D"
+    },
+    {
       "slug": "sanctuaire-du-web",
       "title": "Le Sanctuaire du Web",
       "category": "Dev",
-      "tag": "Web · App",
+      "tag": "Web · Jeu Éducatif",
       "short_description": "Jeu pédagogique interactif d'apprentissage du HTML & CSS avec éditeur live et progression guidée.",
       "description": "Application web interactive permettant d'apprendre les bases du HTML et du CSS de manière ludique aux côtés de Maître Bodhi : défis pratiques, prévisualisation en temps réel et architecture légère déployée sur Cloudflare Pages.",
       "image": "/assets/uploads/sanctuaire-html-css.jpg",
@@ -26,6 +37,19 @@
       "github": "https://github.com/Katsun1236/learning-html-et-css",
       "link": "https://learn-html-and-css.pages.dev",
       "link_label": "Lancer l'appli"
+    },
+    {
+      "slug": "pokemon-studio-fan-maker",
+      "title": "Pokémon Studio — Fan Maker",
+      "category": "Tech",
+      "icon": "fa-gamepad",
+      "tag": "Logiciel · Desktop",
+      "short_description": "Logiciel desktop (.exe) et interface web pour créer facilement des fan-games Pokémon complets.",
+      "description": "Développement d'un studio de création complet (application desktop compilée + backend/frontend) permettant de concevoir des fan-games Pokémon : éditeur visuel, gestion de ressources, scripts et génération de builds.",
+      "stack": "JavaScript, Electron / Exe, Node.js, Architecture Logicielle",
+      "github": "https://github.com/Katsun1236/Pok-mon-fan-maker",
+      "link": "https://github.com/Katsun1236/Pok-mon-fan-maker",
+      "link_label": "Voir sur GitHub"
     },
     {
       "slug": "easy-garden-dev",
@@ -39,6 +63,17 @@
       "github": "https://github.com/Katsun1236/EasyGarden",
       "link": "https://easy-garden.eu",
       "link_label": "Visiter le site"
+    },
+    {
+      "slug": "clipo-studio-pro",
+      "title": "Clipo Studio Pro",
+      "category": "Tech",
+      "icon": "fa-clapperboard",
+      "tag": "Logiciel · Python",
+      "short_description": "Pipeline desktop automatisé de montage vidéo vertical 9:16 avec sous-titres IA Whisper et publication.",
+      "description": "Application desktop Python automatisant la création de vidéos courtes (9:16) : veille de sources, téléchargement HD (yt-dlp), recadrage dynamique, génération de sous-titres synchronisés via Whisper et export prêt à publier.",
+      "stack": "Python, Whisper IA, FFmpeg, Desktop App",
+      "link_label": "Projet Logiciel"
     },
     {
       "slug": "easy-garden-crea",
@@ -58,6 +93,69 @@
       "link_label": "Voir la présentation"
     },
     {
+      "slug": "projet-blocus",
+      "title": "Projet Blocus",
+      "category": "Dev",
+      "icon": "fa-book-open",
+      "tag": "Web · App Étudiante",
+      "short_description": "Application web gratuite conçue pour aider les étudiants à organiser et optimiser leurs révisions.",
+      "description": "Plateforme web gratuite dédiée aux étudiants en période d'examens : outils de suivi, fiches, planification et interface épurée pensée pour rester concentré.",
+      "stack": "JavaScript, HTML, CSS, Web App",
+      "github": "https://github.com/Katsun1236/Projet_Blocus",
+      "link": "https://github.com/Katsun1236/Projet_Blocus",
+      "link_label": "Voir sur GitHub"
+    },
+    {
+      "slug": "skilltree",
+      "title": "SkillTree",
+      "category": "Dev",
+      "icon": "fa-diagram-project",
+      "tag": "Web · Formation",
+      "short_description": "Application web de progression par arbre de compétences pour structurer des parcours de formation.",
+      "description": "Application web interactive modélisant l'acquisition de compétences sous forme d'arbre visuel : déblocage d'étapes, suivi de progression et interface moderne.",
+      "stack": "React, JavaScript, CSS, Web App",
+      "github": "https://github.com/Katsun1236/SkillTree",
+      "link": "https://github.com/Katsun1236/SkillTree",
+      "link_label": "Voir sur GitHub"
+    },
+    {
+      "slug": "arty-assistant",
+      "title": "Arty — Assistant IA",
+      "category": "Tech",
+      "icon": "fa-robot",
+      "tag": "IA · Assistant",
+      "short_description": "Assistant personnel intelligent inspiré de Jarvis pour automatiser des tâches et interactions.",
+      "description": "Conception d'un assistant IA personnel type Jarvis capable de traiter des commandes vocales/textuelles et d'orchestrer des actions du quotidien.",
+      "stack": "IA, Python, Automatisation",
+      "github": "https://github.com/Katsun1236/Arty",
+      "link": "https://github.com/Katsun1236/Arty",
+      "link_label": "Voir sur GitHub"
+    },
+    {
+      "slug": "gamehub",
+      "title": "GameHub",
+      "category": "Dev",
+      "icon": "fa-dice",
+      "tag": "Web · Jeux",
+      "short_description": "Hub de jeux web réunissant plusieurs expériences ludiques dans une interface unifiée.",
+      "description": "Développement d'un portail de mini-jeux directement jouables dans le navigateur avec interface réactive et logique de jeu côté client.",
+      "stack": "JavaScript, HTML, CSS, Game Dev",
+      "github": "https://github.com/Katsun1236/GameHub",
+      "link": "https://github.com/Katsun1236/GameHub",
+      "link_label": "Voir sur GitHub"
+    },
+    {
+      "slug": "2rpa-magazine",
+      "title": "2RPA — Magazine & Illustrations",
+      "category": "Créa",
+      "tag": "Design · Édition",
+      "short_description": "Direction artistique, illustrations Photoshop/Illustrator et mise en page éditoriale complète.",
+      "description": "Projet éditorial complet réalisé en études : recherche de moodboard, créations d'illustrations originales sous Photoshop et Illustrator, et mise en page complète de magazine sous InDesign.",
+      "image": "/assets/uploads/2RPA-Festor-Bastien.webp",
+      "stack": "Photoshop, Illustrator, InDesign, Édition",
+      "link_label": "Aperçu Édition"
+    },
+    {
       "slug": "service-elagage",
       "title": "Service Élagage",
       "category": "Dev",
@@ -75,7 +173,7 @@
       "category": "Dev",
       "tag": "Web · Vitrine",
       "short_description": "Site vitrine artisanal orienté conversion avec galerie de réalisations et prise de contact directe.",
-      "description": "Site vitrine conçu pour valoriser le savoir-faire d'une entreprise familiale du bâtiment / services : structure claire, mise en avant des prestations et déploiement rapide sur Cloudflare Pages.",
+      "description": "Site vitrine conçu pour valoriser le savoir-faire d'une entreprise familiale : structure claire, mise en avant des prestations et déploiement rapide sur Cloudflare Pages.",
       "image": "/assets/uploads/cazzoli-et-fils.jpg",
       "stack": "HTML, CSS, JavaScript, Cloudflare Pages",
       "link": "https://cazzoli-et-fils.pages.dev",
