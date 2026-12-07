@@ -10,8 +10,22 @@
       "description": "Conception et développement du site vitrine B2B officiel pour Gervais Partners, fournisseur européen d'ingrédients botaniques de haute pureté. Interface éditoriale sobre, moteur bilingue instantané (FR/EN), fiches techniques interactives (TDS), génération PDF, demande d'échantillons R&D et SEO B2B.",
       "image": "/assets/uploads/gervais-partners-site-vitrine-b2b.webp",
       "stack": "JavaScript, Tailwind CSS, Multilingue FR/EN, SEO B2B",
+      "github": "https://github.com/Katsun1236/gervais-parteners",
       "link": "https://gervais-partenairs.netlify.app",
       "link_label": "Visiter le site"
+    },
+    {
+      "slug": "sanctuaire-du-web",
+      "title": "Le Sanctuaire du Web",
+      "category": "Dev",
+      "tag": "Web · App",
+      "short_description": "Jeu pédagogique interactif d'apprentissage du HTML & CSS avec éditeur live et progression guidée.",
+      "description": "Application web interactive permettant d'apprendre les bases du HTML et du CSS de manière ludique aux côtés de Maître Bodhi : défis pratiques, prévisualisation en temps réel et architecture légère déployée sur Cloudflare Pages.",
+      "image": "/assets/uploads/sanctuaire-html-css.jpg",
+      "stack": "HTML, CSS, JavaScript, Pédagogie, Cloudflare Pages",
+      "github": "https://github.com/Katsun1236/learning-html-et-css",
+      "link": "https://learn-html-and-css.pages.dev",
+      "link_label": "Lancer l'appli"
     },
     {
       "slug": "easy-garden-dev",
@@ -22,6 +36,7 @@
       "description": "Développement complet du site vitrine d'Easy Garden (jardinier paysagiste en région namuroise) : architecture rapide, mise en valeur des chantiers, optimisation SEO local sur Namur et formulaire de contact qualifié.",
       "image": "/assets/uploads/easy-garden-site-vitrine-jardinier-paysagiste-namur.webp",
       "stack": "HTML, CSS, JavaScript, SEO Local",
+      "github": "https://github.com/Katsun1236/EasyGarden",
       "link": "https://easy-garden.eu",
       "link_label": "Visiter le site"
     },
@@ -41,6 +56,42 @@
       "stack": "Photoshop, Illustrator, Brandboard, Print",
       "link": "https://canva.link/uh38uxvrpw5ztzhg",
       "link_label": "Voir la présentation"
+    },
+    {
+      "slug": "service-elagage",
+      "title": "Service Élagage",
+      "category": "Dev",
+      "tag": "Web · Vitrine",
+      "short_description": "Site vitrine sur mesure pour une entreprise d'élagage et d'abattage dans les Bouches-du-Rhône.",
+      "description": "Conception et déploiement d'un site vitrine éditorial pour l'entreprise Cartillier (Service Élagage) : mise en scène des chantiers réels, carte de zone d'intervention SVG, devis gratuit et performance optimale sur Cloudflare Pages.",
+      "image": "/assets/uploads/service-elagage.jpg",
+      "stack": "HTML, CSS, JavaScript, SVG, Cloudflare Pages",
+      "link": "https://service-elagage.pages.dev",
+      "link_label": "Visiter le site"
+    },
+    {
+      "slug": "cazzoli-et-fils",
+      "title": "Cazzoli & Fils",
+      "category": "Dev",
+      "tag": "Web · Vitrine",
+      "short_description": "Site vitrine artisanal orienté conversion avec galerie de réalisations et prise de contact directe.",
+      "description": "Site vitrine conçu pour valoriser le savoir-faire d'une entreprise familiale du bâtiment / services : structure claire, mise en avant des prestations et déploiement rapide sur Cloudflare Pages.",
+      "image": "/assets/uploads/cazzoli-et-fils.jpg",
+      "stack": "HTML, CSS, JavaScript, Cloudflare Pages",
+      "link": "https://cazzoli-et-fils.pages.dev",
+      "link_label": "Visiter le site"
+    },
+    {
+      "slug": "mike-paysage",
+      "title": "Mike Paysage",
+      "category": "Dev",
+      "tag": "Web · Vitrine",
+      "short_description": "Site vitrine architectural pour un paysagiste avec index interactif de réalisations et carte radar.",
+      "description": "Site vitrine complet pour Mike Paysage : galerie interactive avant/après, présentation des services d'aménagement extérieur, formulaire de demande de devis et hébergement statique haute vitesse.",
+      "image": "/assets/uploads/mike-paysage.jpg",
+      "stack": "HTML, CSS, JavaScript, Cloudflare Pages",
+      "link": "https://mike-paysage.pages.dev",
+      "link_label": "Visiter le site"
     },
     {
       "slug": "articbase",
@@ -67,6 +118,19 @@
       "link_label": "Visiter le site"
     },
     {
+      "slug": "mj-lierre-dev",
+      "title": "MJ Lierre-sur-Sambre",
+      "category": "Créa",
+      "tag": "Design · Éditorial",
+      "short_description": "Identité visuelle Néo-Brutaliste et landing page pour le festival fictif Jeunes Talents (projet HEAJ).",
+      "description": "Création de l'identité visuelle Néo-Brutaliste et intégration de la landing page pour le festival fictif 'Jeunes Talents', réalisée dans le cadre de ma formation à la HEAJ.",
+      "image": "/assets/uploads/mj-lierre-sur-sambre-identite-visuelle-festival-fictif.webp",
+      "stack": "Direction Artistique, HTML, CSS, JavaScript",
+      "github": "https://github.com/Katsun1236/MJ-LSS",
+      "link": "https://mj-lss.netlify.app",
+      "link_label": "Voir le projet"
+    },
+    {
       "slug": "carte-visite-parcs-jardins",
       "title": "Indépendant Parcs & Jardins",
       "category": "Créa",
@@ -77,18 +141,6 @@
       "stack": "Photoshop, Illustrator, Print",
       "link": "https://canva.link/eshl8ebbnckkn6j",
       "link_label": "Voir la carte"
-    },
-    {
-      "slug": "mj-lierre-dev",
-      "title": "MJ Lierre-sur-Sambre",
-      "category": "Créa",
-      "tag": "Design · Éditorial",
-      "short_description": "Identité visuelle Néo-Brutaliste et landing page pour le festival fictif Jeunes Talents (projet HEAJ).",
-      "description": "Création de l'identité visuelle Néo-Brutaliste et intégration de la landing page pour le festival fictif 'Jeunes Talents', réalisée dans le cadre de ma formation à la HEAJ.",
-      "image": "/assets/uploads/mj-lierre-sur-sambre-identite-visuelle-festival-fictif.webp",
-      "stack": "Direction Artistique, HTML, CSS, JavaScript",
-      "link": "https://mj-lss.netlify.app",
-      "link_label": "Voir le projet"
     }
   ]
 }

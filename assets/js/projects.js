@@ -1,6 +1,8 @@
 (function () {
     var allProjects = [];
     var activeFilter = "ALL";
+    var showAll = false;
+    var INITIAL_GRID_COUNT = 4;
 
     function escapeHtml(str) {
         if (typeof str !== "string") return "";
@@ -27,14 +29,18 @@
 
         var tag = escapeHtml(project.tag || project.category);
         var title = escapeHtml(project.title);
+        var desc = escapeHtml(project.short_description || "");
         var hasLink = project.link && project.link !== "#";
+        var hasGithub = project.github && project.github !== "#";
 
         el.innerHTML =
             '<img src="' + escapeHtml(project.image) + '" alt="' + title + '" loading="eager">' +
+            '<div class="project-featured-center-desc">' + desc + '</div>' +
             '<div class="project-featured-overlay">' +
                 '<h3 class="project-featured-title">' + title + '</h3>' +
                 '<div class="project-featured-meta">' +
                     '<span class="tag-badge tag-badge--glass">' + tag + '</span>' +
+                    (hasGithub ? '<a href="' + escapeHtml(project.github) + '" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" aria-label="GitHub ' + title + '"><i class="fa-brands fa-github"></i></a>' : '') +
                     (hasLink ? '<a href="' + escapeHtml(project.link) + '" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" aria-label="Visiter ' + title + '"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>' : '') +
                 '</div>' +
             '</div>';
@@ -61,7 +67,7 @@
         var tag = escapeHtml(project.tag || project.category);
         var badgeClass = isDev(project) ? "tag-badge--dev" : "tag-badge--crea";
         var hasLink = project.link && project.link !== "#";
-        var linkLabel = escapeHtml(project.link_label || (isDev(project) ? "Visiter" : "Voir"));
+        var hasGithub = project.github && project.github !== "#";
 
         el.innerHTML =
             '<div class="project-thumb">' +
@@ -74,8 +80,9 @@
             '</div>' +
             '<p class="project-desc">' + desc + '</p>' +
             '<div class="project-actions">' +
+                (hasGithub ? '<a href="' + escapeHtml(project.github) + '" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" aria-label="Code GitHub"><i class="fa-brands fa-github"></i></a>' : '') +
+                (hasLink ? '<a href="' + escapeHtml(project.link) + '" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" aria-label="Ouvrir en ligne"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>' : '') +
                 '<span>Étude de cas &rarr;</span>' +
-                (hasLink ? '<a href="' + escapeHtml(project.link) + '" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">' + linkLabel + ' <i class="fa-solid fa-arrow-up-right-from-square"></i></a>' : '') +
             '</div>';
 
         el.addEventListener("click", function () { openModal(project); });
@@ -168,6 +175,8 @@
         var featuredWrap = document.getElementById("featured-project");
         var gridWrap = document.getElementById("projects-grid");
         var countEl = document.getElementById("filter-count");
+        var moreWrap = document.getElementById("view-more-wrap");
+        var moreBtn = document.getElementById("view-more-btn");
         if (!gridWrap) return;
 
         var filtered = allProjects.filter(function (p) {
@@ -191,10 +200,20 @@
             }
         }
 
+        var visible = showAll ? filtered : filtered.slice(0, INITIAL_GRID_COUNT);
         gridWrap.innerHTML = "";
-        filtered.forEach(function (p) {
+        visible.forEach(function (p) {
             gridWrap.appendChild(renderCard(p));
         });
+
+        if (moreWrap && moreBtn) {
+            if (filtered.length > INITIAL_GRID_COUNT) {
+                moreWrap.style.display = "block";
+                moreBtn.textContent = showAll ? "Réduire les projets" : "Voir plus de projets (" + (filtered.length - INITIAL_GRID_COUNT) + ")";
+            } else {
+                moreWrap.style.display = "none";
+            }
+        }
     }
 
     document.addEventListener("DOMContentLoaded", function () {
@@ -210,9 +229,18 @@
             });
         }
 
+        var moreBtn = document.getElementById("view-more-btn");
+        if (moreBtn) {
+            moreBtn.addEventListener("click", function () {
+                showAll = !showAll;
+                renderAll();
+            });
+        }
+
         document.querySelectorAll("[data-filter]").forEach(function (btn) {
             btn.addEventListener("click", function () {
                 activeFilter = btn.getAttribute("data-filter");
+                showAll = false;
                 document.querySelectorAll("[data-filter]").forEach(function (b) { b.classList.remove("is-active"); });
                 btn.classList.add("is-active");
                 renderAll();
