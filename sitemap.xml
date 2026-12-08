@@ -10,17 +10,17 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.b-impact.be/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.b-impact.be/contact.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.b-impact.be/contact.html" />
+    <loc>https://www.b-impact.be/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.b-impact.be/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.b-impact.be/contact" />
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.b-impact.be/confidentialite.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.b-impact.be/confidentialite.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.b-impact.be/confidentialite.html" />
+    <loc>https://www.b-impact.be/confidentialite</loc>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.b-impact.be/confidentialite" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.b-impact.be/confidentialite" />
     <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>

@@ -83,7 +83,7 @@
     banner.innerHTML =
       '<div class="cookie-banner__body">' +
         '<p class="cookie-banner__title">Respect de votre vie privée (RGPD)</p>' +
-        '<p class="cookie-banner__text">Ce portfolio utilise des cookies techniques pour mémoriser votre thème et, uniquement avec votre accord, des statistiques anonymes. <a href="/confidentialite.html">En savoir plus</a>.</p>' +
+        '<p class="cookie-banner__text">Ce portfolio utilise des cookies techniques pour mémoriser votre thème et, uniquement avec votre accord, des statistiques anonymes. <a href="/confidentialite">En savoir plus</a>.</p>' +
       '</div>' +
       '<div class="cookie-banner__actions">' +
         '<button type="button" class="cookie-btn cookie-btn--ghost" data-cookie-action="reject">Tout refuser</button>' +
@@ -149,7 +149,7 @@
           '</label>' +
         '</div>' +
         '<div class="cookie-modal__foot">' +
-          '<a href="/confidentialite.html" class="cookie-modal__policy">Politique de confidentialité</a>' +
+          '<a href="/confidentialite" class="cookie-modal__policy">Politique de confidentialité</a>' +
           '<div class="cookie-modal__btns">' +
             '<button type="button" class="cookie-btn cookie-btn--ghost" data-cookie-modal="reject">Tout refuser</button>' +
             '<button type="button" class="cookie-btn cookie-btn--primary" data-cookie-modal="save">Enregistrer</button>' +
