@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="14" fill="#161614"/>
-  <text x="12" y="43" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="30" letter-spacing="-1" fill="#F7F4EE">BF</text>
-  <circle cx="51" cy="40" r="4" fill="#E7B27D"/>
+  <rect width="64" height="64" rx="14" fill="#173826"/>
+  <text x="11" y="43" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="800" font-size="30" letter-spacing="-1.5" fill="#FAF8F4">BF</text>
+  <circle cx="52" cy="40" r="4.5" fill="#D4962A"/>
 </svg>
