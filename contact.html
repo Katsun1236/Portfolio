@@ -5,8 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact — Bastien Festor | Designer &amp; Développeur Web</title>
   <meta name="description" content="Contactez Bastien Festor à Namur &amp; Hainaut (Belgique) pour un site vitrine, une identité visuelle ou une collaboration." />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="https://www.b-impact.be/contact.html" />
+  <link rel="alternate" hreflang="fr-BE" href="https://www.b-impact.be/contact.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.b-impact.be/contact.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_BE" />
+  <meta property="og:site_name" content="Bastien Festor — b-impact.be" />
+  <meta property="og:title" content="Contact — Bastien Festor | Designer &amp; Développeur Web" />
+  <meta property="og:description" content="Contactez Bastien Festor à Namur &amp; Hainaut (Belgique) pour un site vitrine, une identité visuelle ou une collaboration." />
+  <meta property="og:url" content="https://www.b-impact.be/contact.html" />
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
   <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
@@ -83,6 +92,7 @@
   </script>
 </head>
 <body>
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
 
   <header class="site-nav is-scrolled" id="site-nav">
     <div class="wrap nav-inner">
@@ -113,7 +123,7 @@
     <a href="/contact.html">Contact</a>
   </nav>
 
-  <main style="padding-top: 120px; padding-bottom: 96px;">
+  <main id="main" style="padding-top: 120px; padding-bottom: 96px;">
     <div class="wrap">
       <h1 class="section-mega" style="color: var(--text-primary); margin-bottom: 12px;">Démarrons un projet</h1>
       <p class="approach-text" style="margin-bottom: 48px;">
@@ -178,10 +188,36 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <span>&copy; 2026 Bastien Festor — Designer &amp; Développeur Web</span>
-      <span>Namur, Belgique</span>
+      <span style="display: flex; gap: 16px; flex-wrap: wrap; align-items: center;">
+        <a href="/">Accueil</a>
+        <a href="/confidentialite.html">Confidentialité</a>
+        <button type="button" class="cookie-manage-link" data-open-cookie-settings>Gérer les cookies</button>
+      </span>
     </div>
   </footer>
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "@id": "https://www.b-impact.be/contact.html#contactpage",
+        "url": "https://www.b-impact.be/contact.html",
+        "name": "Contact — Bastien Festor",
+        "inLanguage": "fr-BE"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.b-impact.be/" },
+          { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://www.b-impact.be/contact.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script src="/assets/js/cookies.js" defer></script>
   <script src="/assets/js/contact-form.js"></script>
   <script>
     (function () {
