@@ -8,7 +8,11 @@
       "tag": "Web · B2B",
       "short_description": "Site vitrine B2B bilingue (FR/EN) avec catalogue d'ingrédients botaniques, fiches TDS et génération PDF.",
       "description": "Conception et développement du site vitrine B2B officiel pour Gervais Partners, fournisseur européen d'ingrédients botaniques de haute pureté. Interface éditoriale sobre, moteur bilingue instantané (FR/EN), fiches techniques interactives (TDS), génération PDF, demande d'échantillons R&D et SEO B2B.",
-      "image": "/assets/uploads/gervais-partners-site-vitrine-b2b.webp",
+      "image": "/assets/uploads/gervais-partners-hero.jpg",
+      "gallery": [
+        "/assets/uploads/gervais-partners-hero.jpg",
+        "/assets/uploads/gervais-partners-catalogue.jpg"
+      ],
       "stack": "JavaScript, Tailwind CSS, Multilingue FR/EN, SEO B2B",
       "github": "https://github.com/Katsun1236/gervais-parteners",
       "link": "https://gervaispartners.com/index.html",
