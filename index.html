@@ -101,7 +101,7 @@
       <div class="wrap">
         <h1 class="hero-headline">
           Salut, je suis <span class="hero-name-outline">Bastien</span><br />
-          <span class="hero-role-line">Et je suis <span class="hero-dynamic is-gold" id="hero-dynamic">toujours en train d'apprendre.</span></span>
+          <span class="hero-role-line">Et je suis <span class="hero-dynamic" id="hero-dynamic">un créatif.</span></span>
         </h1>
 
         <div class="toolkit-wrap">
@@ -472,13 +472,16 @@
 
       if (dynEl && !reducedMotion) {
         var roles = [
-          { text: "un créatif.", gold: false, delay: 220 },
-          { text: "un designer.", gold: false, delay: 220 },
-          { text: "un développeur.", gold: false, delay: 220 },
-          { text: "un solutionneur.", gold: false, delay: 220 },
+          { text: "un créatif.", gold: false, delay: 190 },
+          { text: "un designer.", gold: false, delay: 190 },
+          { text: "un développeur.", gold: false, delay: 190 },
+          { text: "un monteur.", gold: false, delay: 190 },
+          { text: "un bâtisseur.", gold: false, delay: 190 },
+          { text: "un stratège.", gold: false, delay: 190 },
+          { text: "un solutionneur.", gold: false, delay: 190 },
           { text: "toujours en train d'apprendre.", gold: true, delay: 3200 }
         ];
-        var idx = roles.length - 1;
+        var idx = 0;
         function nextRole() {
           idx = (idx + 1) % roles.length;
           var item = roles[idx];
@@ -488,9 +491,9 @@
             dynEl.classList.toggle("is-gold", item.gold);
             dynEl.classList.remove("is-changing");
             setTimeout(nextRole, item.delay);
-          }, 55);
+          }, 50);
         }
-        setTimeout(nextRole, 2200);
+        setTimeout(nextRole, 220);
       }
 
       if (topoEl && !reducedMotion) {
