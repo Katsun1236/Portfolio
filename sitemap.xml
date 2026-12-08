@@ -10,6 +10,30 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.b-impact.be/creation-site-web-namur</loc>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.b-impact.be/creation-site-web-namur" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.b-impact.be/creation-site-web-namur" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.b-impact.be/creation-site-web-charleroi</loc>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.b-impact.be/creation-site-web-charleroi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.b-impact.be/creation-site-web-charleroi" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.b-impact.be/identite-visuelle-belgique</loc>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.b-impact.be/identite-visuelle-belgique" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.b-impact.be/identite-visuelle-belgique" />
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.b-impact.be/contact</loc>
     <xhtml:link rel="alternate" hreflang="fr-BE" href="https://www.b-impact.be/contact" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.b-impact.be/contact" />
