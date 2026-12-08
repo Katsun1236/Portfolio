@@ -15,12 +15,12 @@
       "link_label": "Visiter le site"
     },
     {
-      "slug": "village-3d-belge",
-      "title": "Village Belge 3D — Tilia",
+      "slug": "montigny-le-tilleul-3d",
+      "title": "Montigny-le-Tilleul 3D",
       "category": "Tech",
       "tag": "3D · Environnement",
-      "short_description": "Modélisation et mise en scène 3D d'un village belge complet (église, pavés, véhicules et bâtiment Tilia).",
-      "description": "Création d'un environnement 3D complet inspiré d'un village belge : modélisation architecturale de l'église, des maisons en brique, de la place pavée, du mobilier urbain, des véhicules et intégration du bâtiment Tilia sous éclairage naturel.",
+      "short_description": "Modélisation et mise en scène 3D de la place de Montigny-le-Tilleul (église, pavés, véhicules et Tilia).",
+      "description": "Création d'un environnement 3D complet reproduisant le centre de Montigny-le-Tilleul : modélisation architecturale de l'église, des maisons en brique, de la place pavée, du mobilier urbain, des véhicules et du bâtiment Tilia sous éclairage naturel.",
       "image": "/assets/uploads/village-3d-tilia.jpg",
       "stack": "Modélisation 3D, Level Design, Texturing, Éclairage",
       "link_label": "Aperçu 3D"
@@ -39,24 +39,6 @@
       "link_label": "Lancer l'appli"
     },
     {
-      "slug": "pokemon-studio-fan-maker",
-      "title": "Pokémon Studio — Fan Maker",
-      "category": "Tech",
-      "tag": "Logiciel · Desktop",
-      "short_description": "Logiciel desktop (.exe) et interface web pour créer facilement des fan-games Pokémon complets.",
-      "description": "Développement d'un studio de création complet (application desktop Electron + backend Node.js + frontend React/TypeScript) permettant de concevoir des fan-games Pokémon : Pokédex complet (1018 Pokémon), éditeur Tiled, rencontres sauvages, attaques, objets et export standalone.",
-      "image": "/assets/uploads/pokemon-studio-1.jpg",
-      "gallery": [
-        "/assets/uploads/pokemon-studio-1.jpg",
-        "/assets/uploads/pokemon-studio-2.jpg",
-        "/assets/uploads/pokemon-studio-3.jpg"
-      ],
-      "stack": "React, TypeScript, Electron, Node.js, Tiled",
-      "github": "https://github.com/Katsun1236/Pok-mon-fan-maker",
-      "link": "https://github.com/Katsun1236/Pok-mon-fan-maker",
-      "link_label": "Voir sur GitHub"
-    },
-    {
       "slug": "easy-garden-dev",
       "title": "Easy Garden — Web",
       "category": "Dev",
@@ -68,6 +50,23 @@
       "github": "https://github.com/Katsun1236/EasyGarden",
       "link": "https://easy-garden.eu",
       "link_label": "Visiter le site"
+    },
+    {
+      "slug": "nomad-charte",
+      "title": "Nomad — Identité & Social",
+      "category": "Créa",
+      "tag": "Design · Charte",
+      "short_description": "Charte graphique complète (logo, palette néon, typographies) et campagne Instagram pour Nomad à Namur.",
+      "description": "Création complète de l'identité visuelle de Nomad (« Explore Beyond ») sur Figma : logo & déclinaisons, système de couleurs (#FF6500, #5DFF00, #456FFF, #C000FF), typographies, éléments graphiques réutilisables et déclinaison en posts, Reels, carrousel panoramique et stories Instagram.",
+      "image": "/assets/uploads/nomad-2.jpg",
+      "gallery": [
+        "/assets/uploads/nomad-2.jpg",
+        "/assets/uploads/nomad-1.jpg",
+        "/assets/uploads/nomad-3.jpg"
+      ],
+      "stack": "Figma, Charte Graphique, Social Media, Branding",
+      "link": "https://www.figma.com/design/jrpuihXm9WzRTvSKnqLbcJ/Workshop-Figma-Template",
+      "link_label": "Voir sur Figma"
     },
     {
       "slug": "easy-garden-crea",
@@ -124,13 +123,32 @@
       "slug": "gamehub",
       "title": "GameHub",
       "category": "Dev",
-      "icon": "fa-dice",
       "tag": "Web · Jeux",
       "short_description": "Hub de jeux web réunissant plusieurs expériences ludiques dans une interface unifiée.",
       "description": "Développement d'un portail de mini-jeux directement jouables dans le navigateur avec interface réactive et logique de jeu côté client.",
+      "image": "/assets/uploads/gamehub-cover.jpg",
       "stack": "JavaScript, HTML, CSS, Game Dev",
       "github": "https://github.com/Katsun1236/GameHub",
       "link": "https://github.com/Katsun1236/GameHub",
+      "link_label": "Voir sur GitHub"
+    },
+    {
+      "slug": "pokemon-studio-fan-maker",
+      "title": "Pokémon Studio — Fan Maker",
+      "category": "Tech",
+      "tag": "Logiciel · Desktop",
+      "short_description": "Logiciel desktop (.exe) et interface web pour créer facilement des fan-games Pokémon complets.",
+      "description": "Développement d'un studio de création complet (application desktop Electron + backend Node.js + frontend React/TypeScript) permettant de concevoir des fan-games Pokémon : Pokédex complet (1018 Pokémon), éditeur Tiled, rencontres sauvages, attaques, objets et export standalone.",
+      "image": "/assets/uploads/pokemon-studio-cover.jpg",
+      "gallery": [
+        "/assets/uploads/pokemon-studio-cover.jpg",
+        "/assets/uploads/pokemon-studio-1.jpg",
+        "/assets/uploads/pokemon-studio-2.jpg",
+        "/assets/uploads/pokemon-studio-3.jpg"
+      ],
+      "stack": "React, TypeScript, Electron, Node.js, Tiled",
+      "github": "https://github.com/Katsun1236/Pok-mon-fan-maker",
+      "link": "https://github.com/Katsun1236/Pok-mon-fan-maker",
       "link_label": "Voir sur GitHub"
     },
     {
