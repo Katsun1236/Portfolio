@@ -42,11 +42,16 @@
       "slug": "pokemon-studio-fan-maker",
       "title": "Pokémon Studio — Fan Maker",
       "category": "Tech",
-      "icon": "fa-gamepad",
       "tag": "Logiciel · Desktop",
       "short_description": "Logiciel desktop (.exe) et interface web pour créer facilement des fan-games Pokémon complets.",
-      "description": "Développement d'un studio de création complet (application desktop compilée + backend/frontend) permettant de concevoir des fan-games Pokémon : éditeur visuel, gestion de ressources, scripts et génération de builds.",
-      "stack": "JavaScript, Electron / Exe, Node.js, Architecture Logicielle",
+      "description": "Développement d'un studio de création complet (application desktop Electron + backend Node.js + frontend React/TypeScript) permettant de concevoir des fan-games Pokémon : Pokédex complet (1018 Pokémon), éditeur Tiled, rencontres sauvages, attaques, objets et export standalone.",
+      "image": "/assets/uploads/pokemon-studio-1.jpg",
+      "gallery": [
+        "/assets/uploads/pokemon-studio-1.jpg",
+        "/assets/uploads/pokemon-studio-2.jpg",
+        "/assets/uploads/pokemon-studio-3.jpg"
+      ],
+      "stack": "React, TypeScript, Electron, Node.js, Tiled",
       "github": "https://github.com/Katsun1236/Pok-mon-fan-maker",
       "link": "https://github.com/Katsun1236/Pok-mon-fan-maker",
       "link_label": "Voir sur GitHub"
@@ -63,17 +68,6 @@
       "github": "https://github.com/Katsun1236/EasyGarden",
       "link": "https://easy-garden.eu",
       "link_label": "Visiter le site"
-    },
-    {
-      "slug": "clipo-studio-pro",
-      "title": "Clipo Studio Pro",
-      "category": "Tech",
-      "icon": "fa-clapperboard",
-      "tag": "Logiciel · Python",
-      "short_description": "Pipeline desktop automatisé de montage vidéo vertical 9:16 avec sous-titres IA Whisper et publication.",
-      "description": "Application desktop Python automatisant la création de vidéos courtes (9:16) : veille de sources, téléchargement HD (yt-dlp), recadrage dynamique, génération de sous-titres synchronisés via Whisper et export prêt à publier.",
-      "stack": "Python, Whisper IA, FFmpeg, Desktop App",
-      "link_label": "Projet Logiciel"
     },
     {
       "slug": "easy-garden-crea",
@@ -96,39 +90,34 @@
       "slug": "projet-blocus",
       "title": "Projet Blocus",
       "category": "Dev",
-      "icon": "fa-book-open",
       "tag": "Web · App Étudiante",
       "short_description": "Application web gratuite conçue pour aider les étudiants à organiser et optimiser leurs révisions.",
-      "description": "Plateforme web gratuite dédiée aux étudiants en période d'examens : outils de suivi, fiches, planification et interface épurée pensée pour rester concentré.",
-      "stack": "JavaScript, HTML, CSS, Web App",
+      "description": "Plateforme web gratuite dédiée aux étudiants en période d'examens : synthèses intelligentes, quiz générés, mode clan et suivi de progression dans une interface moderne et rapide.",
+      "image": "/assets/uploads/projet-blocus-1.jpg",
+      "gallery": [
+        "/assets/uploads/projet-blocus-1.jpg",
+        "/assets/uploads/projet-blocus-2.jpg"
+      ],
+      "stack": "React, JavaScript, Tailwind CSS, Web App",
       "github": "https://github.com/Katsun1236/Projet_Blocus",
-      "link": "https://github.com/Katsun1236/Projet_Blocus",
-      "link_label": "Voir sur GitHub"
+      "link": "https://projet-blocus.vercel.app",
+      "link_label": "Visiter l'appli"
     },
     {
       "slug": "skilltree",
       "title": "SkillTree",
       "category": "Dev",
-      "icon": "fa-diagram-project",
       "tag": "Web · Formation",
-      "short_description": "Application web de progression par arbre de compétences pour structurer des parcours de formation.",
-      "description": "Application web interactive modélisant l'acquisition de compétences sous forme d'arbre visuel : déblocage d'étapes, suivi de progression et interface moderne.",
-      "stack": "React, JavaScript, CSS, Web App",
+      "short_description": "Application web de progression par arbre de compétences interactif pour structurer des parcours de formation.",
+      "description": "Application web interactive modélisant l'acquisition de compétences sous forme d'arbre visuel : déblocage d'étapes, niveaux XP, zoom/pan fluide, éditeur de nœuds et authentification Supabase.",
+      "image": "/assets/uploads/skilltree-1.jpg",
+      "gallery": [
+        "/assets/uploads/skilltree-1.jpg",
+        "/assets/uploads/skilltree-2.jpg"
+      ],
+      "stack": "React, Tailwind CSS, Supabase, Web App",
       "github": "https://github.com/Katsun1236/SkillTree",
       "link": "https://github.com/Katsun1236/SkillTree",
-      "link_label": "Voir sur GitHub"
-    },
-    {
-      "slug": "arty-assistant",
-      "title": "Arty — Assistant IA",
-      "category": "Tech",
-      "icon": "fa-robot",
-      "tag": "IA · Assistant",
-      "short_description": "Assistant personnel intelligent inspiré de Jarvis pour automatiser des tâches et interactions.",
-      "description": "Conception d'un assistant IA personnel type Jarvis capable de traiter des commandes vocales/textuelles et d'orchestrer des actions du quotidien.",
-      "stack": "IA, Python, Automatisation",
-      "github": "https://github.com/Katsun1236/Arty",
-      "link": "https://github.com/Katsun1236/Arty",
       "link_label": "Voir sur GitHub"
     },
     {
