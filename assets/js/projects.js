@@ -1,5 +1,7 @@
 (function () {
     var allProjects = [];
+    var currentList = [];
+    var currentIndex = -1;
     var activeFilter = "ALL";
     var showAll = false;
     var INITIAL_GRID_COUNT = 4;
@@ -24,7 +26,7 @@
 
     function renderFeatured(project) {
         var el = document.createElement("article");
-        el.className = "project-featured";
+        el.className = "project-featured reveal is-visible";
         el.setAttribute("tabindex", "0");
         el.setAttribute("role", "button");
         el.setAttribute("aria-label", "Ouvrir le projet " + project.title);
@@ -47,11 +49,11 @@
                 '</div>' +
             '</div>';
 
-        el.addEventListener("click", function () { openModal(project); });
+        el.addEventListener("click", function () { openModalBySlug(project.slug); });
         el.addEventListener("keydown", function (e) {
             if (e.key === "Enter" || e.key === " ") {
                 e.preventDefault();
-                openModal(project);
+                openModalBySlug(project.slug);
             }
         });
         return el;
@@ -59,7 +61,7 @@
 
     function renderCard(project) {
         var el = document.createElement("article");
-        el.className = "project-card";
+        el.className = "project-card reveal is-visible";
         el.setAttribute("tabindex", "0");
         el.setAttribute("role", "button");
         el.setAttribute("aria-label", "Voir le détail de " + project.title);
@@ -91,17 +93,26 @@
                 '<span>Étude de cas &rarr;</span>' +
             '</div>';
 
-        el.addEventListener("click", function () { openModal(project); });
+        el.addEventListener("click", function () { openModalBySlug(project.slug); });
         el.addEventListener("keydown", function (e) {
             if (e.key === "Enter" || e.key === " ") {
                 e.preventDefault();
-                openModal(project);
+                openModalBySlug(project.slug);
             }
         });
         return el;
     }
 
-    function openModal(project) {
+    function openModalBySlug(slug) {
+        var idx = currentList.findIndex(function (p) { return p.slug === slug; });
+        if (idx === -1) idx = 0;
+        openModalAt(idx);
+    }
+
+    function openModalAt(idx) {
+        if (!currentList.length) return;
+        currentIndex = (idx + currentList.length) % currentList.length;
+        var project = currentList[currentIndex];
         var modal = document.getElementById("project-modal");
         if (!modal) return;
 
@@ -112,6 +123,10 @@
         var descEl = document.getElementById("modal-desc");
         var stackEl = document.getElementById("modal-stack");
         var linkEl = document.getElementById("modal-link");
+        var ghEl = document.getElementById("modal-github");
+        var counterEl = document.getElementById("modal-counter");
+
+        if (counterEl) counterEl.textContent = (currentIndex + 1) + " / " + currentList.length;
 
         var gallery = Array.isArray(project.gallery) && project.gallery.length
             ? project.gallery
@@ -131,11 +146,11 @@
         if (thumbsEl) {
             thumbsEl.innerHTML = "";
             if (gallery.length > 1) {
-                gallery.forEach(function (src, idx) {
+                gallery.forEach(function (src, i) {
                     var btn = document.createElement("button");
                     btn.type = "button";
-                    btn.className = "modal-thumb-btn" + (idx === 0 ? " is-active" : "");
-                    btn.innerHTML = '<img src="' + escapeHtml(src) + '" alt="Aperçu ' + (idx + 1) + '">';
+                    btn.className = "modal-thumb-btn" + (i === 0 ? " is-active" : "");
+                    btn.innerHTML = '<img src="' + escapeHtml(src) + '" alt="Aperçu ' + (i + 1) + '">';
                     btn.addEventListener("click", function () {
                         if (imgEl) imgEl.src = src;
                         thumbsEl.querySelectorAll(".modal-thumb-btn").forEach(function (b) { b.classList.remove("is-active"); });
@@ -170,6 +185,12 @@
             linkEl.innerHTML = escapeHtml(project.link_label || "Voir en ligne") + ' <i class="fa-solid fa-arrow-up-right-from-square"></i>';
         }
 
+        if (ghEl) {
+            var hasGh = project.github && project.github !== "#" && project.github !== project.link;
+            ghEl.href = hasGh ? project.github : "#";
+            ghEl.style.display = hasGh ? "inline-flex" : "none";
+        }
+
         modal.classList.add("is-open");
         modal.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
@@ -181,6 +202,18 @@
         modal.classList.remove("is-open");
         modal.setAttribute("aria-hidden", "true");
         document.body.style.overflow = "";
+    }
+
+    function updateFilterCounts() {
+        document.querySelectorAll("[data-filter]").forEach(function (btn) {
+            var cat = btn.getAttribute("data-filter");
+            var label = btn.getAttribute("data-label") || btn.textContent.replace(/\s*\(\d+\)$/, "");
+            btn.setAttribute("data-label", label);
+            var n = cat === "ALL"
+                ? allProjects.length
+                : allProjects.filter(function (p) { return p.category === cat; }).length;
+            btn.textContent = label + " (" + n + ")";
+        });
     }
 
     function renderAll() {
@@ -195,6 +228,8 @@
             if (activeFilter === "ALL") return true;
             return p.category === activeFilter;
         });
+
+        currentList = filtered.slice();
 
         if (countEl) {
             countEl.textContent = filtered.length + " projet" + (filtered.length > 1 ? "s" : "");
@@ -232,12 +267,19 @@
         var modal = document.getElementById("project-modal");
         if (modal) {
             var closeBtn = modal.querySelector(".modal-close");
+            var prevBtn = document.getElementById("modal-prev");
+            var nextBtn = document.getElementById("modal-next");
             if (closeBtn) closeBtn.addEventListener("click", closeModal);
+            if (prevBtn) prevBtn.addEventListener("click", function () { openModalAt(currentIndex - 1); });
+            if (nextBtn) nextBtn.addEventListener("click", function () { openModalAt(currentIndex + 1); });
             modal.addEventListener("click", function (e) {
                 if (e.target === modal) closeModal();
             });
             document.addEventListener("keydown", function (e) {
-                if (e.key === "Escape" && modal.classList.contains("is-open")) closeModal();
+                if (!modal.classList.contains("is-open")) return;
+                if (e.key === "Escape") closeModal();
+                if (e.key === "ArrowLeft") openModalAt(currentIndex - 1);
+                if (e.key === "ArrowRight") openModalAt(currentIndex + 1);
             });
         }
 
@@ -263,6 +305,7 @@
             .then(function (res) { return res.json(); })
             .then(function (data) {
                 allProjects = data.projects || [];
+                updateFilterCounts();
                 renderAll();
             })
             .catch(function (err) {

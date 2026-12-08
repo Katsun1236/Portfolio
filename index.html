@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bastien Festor — Designer &amp; Développeur Web | Namur, Belgique</title>
-  <meta name="description" content="Bastien Festor, designer graphique et développeur web freelance à Namur &amp; Hainaut (Belgique). Identité visuelle, sites vitrines rapides, landing pages et SEO local." />
+  <meta name="description" content="Bastien Festor, designer graphique et développeur web freelance à Namur &amp; Hainaut (Belgique). Identité visuelle, sites vitrines rapides, applications web, 3D et SEO local." />
   <meta name="author" content="Bastien Festor" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.b-impact.be/" />
@@ -18,13 +18,13 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.b-impact.be/" />
   <meta property="og:title" content="Bastien Festor — Designer &amp; Développeur Web" />
-  <meta property="og:description" content="Identités visuelles et sites web sur-mesure conçus ensemble pour PME, indépendants et projets digitaux." />
+  <meta property="og:description" content="Identités visuelles, sites web sur-mesure, logiciels et projets 3D conçus par Bastien Festor en Belgique." />
   <meta property="og:image" content="https://www.b-impact.be/assets/uploads/gervais-partners-site-vitrine-b2b.webp" />
   <meta property="og:locale" content="fr_BE" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Bastien Festor — Designer &amp; Développeur Web" />
-  <meta name="twitter:description" content="Identités visuelles et sites web sur-mesure à Namur, Belgique." />
+  <meta name="twitter:description" content="Identités visuelles, sites web sur-mesure, logiciels et projets 3D à Namur, Belgique." />
   <meta name="twitter:image" content="https://www.b-impact.be/assets/uploads/gervais-partners-site-vitrine-b2b.webp" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,13 +45,16 @@
 </head>
 <body>
 
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
   <header class="site-nav" id="site-nav">
     <div class="wrap nav-inner">
       <a href="#about" class="brand-mark">BASTIEN FESTOR<span class="brand-dot">.</span></a>
 
       <nav class="nav-links" aria-label="Navigation principale">
-        <a href="#about">À propos</a>
+        <a href="#about" class="active">À propos</a>
         <a href="#projects">Projets</a>
+        <a href="#services">Services</a>
         <a href="#approach">Parcours</a>
         <a href="#skills">Compétences</a>
         <a href="#contact">Contact</a>
@@ -71,6 +74,7 @@
   <nav class="mobile-drawer" id="mobile-drawer" aria-label="Menu mobile">
     <a href="#about">À propos</a>
     <a href="#projects">Projets</a>
+    <a href="#services">Services</a>
     <a href="#approach">Parcours</a>
     <a href="#skills">Compétences</a>
     <a href="#contact">Contact</a>
@@ -78,7 +82,7 @@
 
   <main>
     <section id="about" class="hero">
-      <svg class="hero-topo" viewBox="0 0 1440 820" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <svg class="hero-topo" id="hero-topo" viewBox="0 0 1440 820" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <path d="M-80 120C140 60 280 220 480 180C680 140 740 -20 980 40C1220 100 1320 260 1520 180" stroke="var(--forest)" stroke-width="1.1"/>
         <path d="M-80 190C160 130 300 290 500 240C700 190 770 40 1010 100C1250 160 1340 320 1520 250" stroke="var(--forest)" stroke-width="1"/>
         <path d="M-80 270C180 210 330 360 530 310C730 260 800 110 1040 170C1280 230 1360 390 1520 320" stroke="var(--gold)" stroke-width="1.1"/>
@@ -107,13 +111,18 @@
           </div>
         </div>
       </div>
+
+      <a href="#projects" class="hero-scroll-hint" aria-label="Découvrir les projets">
+        <span>Scroll</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
     </section>
 
     <section id="projects" class="section-block">
       <div class="wrap">
-        <h2 class="section-mega">Projets</h2>
+        <h2 class="section-mega reveal">Projets</h2>
 
-        <div class="filter-bar">
+        <div class="filter-bar reveal">
           <div class="filter-group" role="tablist" aria-label="Filtrer les projets">
             <button type="button" class="filter-btn is-active" data-filter="ALL">TOUS</button>
             <button type="button" class="filter-btn" data-filter="Dev">[Web &amp; Apps]</button>
@@ -131,12 +140,59 @@
       </div>
     </section>
 
+    <section id="services" class="section-block">
+      <div class="wrap">
+        <h2 class="section-mega reveal">Services</h2>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div>
+              <span class="service-num">01 · IDENTITÉ &amp; PRINT</span>
+              <h3>Image de marque</h3>
+              <p>Une identité claire et professionnelle qui donne confiance dès le premier contact, sur écran comme sur le terrain.</p>
+            </div>
+            <ul class="service-list">
+              <li>Logo &amp; Charte graphique</li>
+              <li>Cartes de visite &amp; Flyers</li>
+              <li>Visuels réseaux &amp; Montage vidéo</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div>
+              <span class="service-num">02 · WEB &amp; SEO LOCAL</span>
+              <h3>Site Vitrine Clé en Main</h3>
+              <p>Des sites sur-mesure ultra-rapides pensés pour les PME et artisans, optimisés pour ressortir sur Google dans votre région.</p>
+            </div>
+            <ul class="service-list">
+              <li>Design responsive sur-mesure</li>
+              <li>Indexation &amp; SEO local Google</li>
+              <li>Hébergement rapide Cloudflare Pages</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div>
+              <span class="service-num">03 · APPS, 3D &amp; OUTILS</span>
+              <h3>Développement Sur-Mesure</h3>
+              <p>Applications web interactives, outils desktop automatisés, prototypes 3D ou solutions métier adaptées à vos besoins.</p>
+            </div>
+            <ul class="service-list">
+              <li>Applications React / JS / PHP</li>
+              <li>Outils Python &amp; Automatisation</li>
+              <li>Scènes 3D &amp; Prototypes interactifs</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="approach" class="section-block section-forest">
       <div class="wrap">
-        <h2 class="section-mega">Parcours</h2>
+        <h2 class="section-mega reveal">Parcours</h2>
 
         <div class="approach-grid">
-          <div>
+          <div class="reveal">
             <img src="/assets/uploads/IMG_20241030_110052_490.webp" alt="Portrait de Bastien Festor" class="approach-portrait" />
             <h3 class="approach-lead">Une double casquette, <strong>un seul interlocuteur</strong>.</h3>
             <p class="approach-text">
@@ -147,7 +203,7 @@
             </p>
           </div>
 
-          <div class="exp-list">
+          <div class="exp-list reveal">
             <div class="exp-item">
               <div>
                 <h4 class="exp-title">Développement Web &amp; Sites Vitrines</h4>
@@ -157,10 +213,17 @@
             </div>
             <div class="exp-item">
               <div>
-                <h4 class="exp-title">Identité Visuelle &amp; Design Print</h4>
-                <p class="exp-sub">Logos, brandboards, cartes de visite, flyers et direction artistique pour indépendants et événements.</p>
+                <h4 class="exp-title">Identité Visuelle, Vidéo &amp; Print</h4>
+                <p class="exp-sub">Logos, brandboards, cartes de visite, montages Premiere Pro et direction artistique pour indépendants et événements.</p>
               </div>
               <span class="exp-date">2024 — Présent</span>
+            </div>
+            <div class="exp-item">
+              <div>
+                <h4 class="exp-title">Logiciels, IA &amp; Environnements 3D</h4>
+                <p class="exp-sub">Applications desktop Python/.exe, assistants IA, scènes 3D architecturales et outils sur-mesure.</p>
+              </div>
+              <span class="exp-date">2023 — Présent</span>
             </div>
             <div class="exp-item">
               <div>
@@ -176,9 +239,9 @@
 
     <section id="skills" class="section-block">
       <div class="wrap">
-        <h2 class="section-mega">Compétences</h2>
+        <h2 class="section-mega reveal">Compétences</h2>
 
-        <div class="skills-grid">
+        <div class="skills-grid reveal">
           <div class="skill-card">
             <div class="skill-icon skill-icon--dev"><i class="fa-brands fa-html5"></i></div>
             <div><span class="skill-name">HTML5 &amp; JavaScript</span><span class="skill-cat">Front-End</span></div>
@@ -228,36 +291,65 @@
             <div><span class="skill-name">Identité &amp; Print</span><span class="skill-cat">Brandboards</span></div>
           </div>
         </div>
+
+        <div class="github-strip reveal">
+          <div class="github-stats">
+            <div class="gh-stat"><strong id="gh-repos">20+</strong><span>Dépôts GitHub</span></div>
+            <div class="gh-stat"><strong>19</strong><span>Projets vitrines &amp; apps</span></div>
+            <div class="gh-stat"><strong>4 pôles</strong><span>Web · Créa · 3D · Outils</span></div>
+          </div>
+          <a href="https://github.com/Katsun1236" target="_blank" rel="noopener noreferrer" class="link-underlined">
+            Voir le GitHub <span aria-hidden="true">&nearr;</span>
+          </a>
+        </div>
       </div>
     </section>
 
     <section id="contact" class="section-block">
       <div class="wrap contact-grid">
-        <div>
+        <div class="reveal">
           <h2 class="section-mega" style="margin-bottom: 16px;">Contact</h2>
           <p class="approach-text" style="margin-bottom: 24px;">
-            Un projet de site vitrine, d’identité visuelle ou une collaboration ? Discutons-en directement.
+            Un projet de site vitrine, d’identité visuelle, de montage vidéo ou une collaboration ? Écris-moi directement.
           </p>
-          <a href="/contact.html" class="btn-primary">
-            Démarrer un projet <i class="fa-solid fa-arrow-right"></i>
-          </a>
+
+          <div class="contact-meta">
+            <div>
+              <span class="contact-label">Localisation</span>
+              <span>Namur &amp; Hainaut, Belgique</span>
+            </div>
+            <div>
+              <span class="contact-label">E-mail direct</span>
+              <div class="email-row">
+                <a href="mailto:contact@b-impact.be" class="contact-email">contact@b-impact.be</a>
+                <button type="button" class="copy-btn" id="copy-email-btn">Copier</button>
+              </div>
+            </div>
+            <div class="contact-socials">
+              <a href="https://www.linkedin.com/in/bastien-festor-927277349" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+              <a href="https://github.com/Katsun1236" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+              <a href="https://www.instagram.com/_bastien_f/" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a>
+            </div>
+          </div>
         </div>
 
-        <div class="contact-meta">
-          <div>
-            <span class="contact-label">Localisation</span>
-            <span>Namur &amp; Hainaut, Belgique</span>
+        <form class="quick-form reveal" id="quick-contact-form">
+          <div class="quick-row">
+            <input type="text" name="name" placeholder="Votre nom" required />
+            <input type="email" name="email" placeholder="Votre e-mail" required />
           </div>
-          <div>
-            <span class="contact-label">E-mail direct</span>
-            <a href="mailto:contact@b-impact.be" class="contact-email">contact@b-impact.be</a>
-          </div>
-          <div class="contact-socials">
-            <a href="https://www.linkedin.com/in/bastien-festor-927277349" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
-            <a href="https://github.com/Katsun1236" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
-            <a href="https://www.instagram.com/_bastien_f/" target="_blank" rel="noopener noreferrer">Instagram &nearr;</a>
-          </div>
-        </div>
+          <select name="subject" aria-label="Type de projet">
+            <option value="Site Vitrine">Site Vitrine &amp; SEO Local</option>
+            <option value="Identité Visuelle">Identité Visuelle / Print / Vidéo</option>
+            <option value="Pack Complet">Pack Complet (Identité + Site)</option>
+            <option value="App / Logiciel / 3D">Application / Logiciel / 3D</option>
+          </select>
+          <textarea name="message" rows="4" placeholder="Décrivez brièvement votre projet ou votre besoin..." required></textarea>
+          <button type="submit" class="btn-primary" style="width: 100%;">
+            Envoyer le message <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <div id="quick-status" role="status" style="margin-top: 10px; font-size: 0.84rem; text-align: center; color: var(--text-secondary);"></div>
+        </form>
       </div>
     </section>
   </main>
@@ -271,9 +363,16 @@
 
   <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-panel">
-      <button type="button" class="modal-close" aria-label="Fermer la fenêtre">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
+      <div class="modal-top-bar">
+        <div class="modal-nav-group">
+          <button type="button" class="modal-nav-btn" id="modal-prev" aria-label="Projet précédent"><i class="fa-solid fa-arrow-left"></i></button>
+          <button type="button" class="modal-nav-btn" id="modal-next" aria-label="Projet suivant"><i class="fa-solid fa-arrow-right"></i></button>
+          <span id="modal-counter" style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted); align-self: center; margin-left: 6px;"></span>
+        </div>
+        <button type="button" class="modal-close" aria-label="Fermer la fenêtre">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
       <div class="modal-media">
         <img id="modal-img" src="" alt="" />
       </div>
@@ -283,7 +382,10 @@
         <h3 class="modal-title" id="modal-title"></h3>
         <p class="modal-desc" id="modal-desc"></p>
         <div class="modal-stack" id="modal-stack"></div>
-        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="modal-link"></a>
+        <div class="modal-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="modal-link"></a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="link-underlined" id="modal-github" style="display: none;">Code GitHub &nearr;</a>
+        </div>
       </div>
     </div>
   </div>
@@ -315,11 +417,17 @@
   <script>
     (function () {
       var nav = document.getElementById("site-nav");
+      var progress = document.getElementById("scroll-progress");
       var toggle = document.getElementById("theme-toggle");
       var icon = document.getElementById("theme-icon");
       var burger = document.getElementById("burger-btn");
       var drawer = document.getElementById("mobile-drawer");
       var dynEl = document.getElementById("hero-dynamic");
+      var topoEl = document.getElementById("hero-topo");
+      var copyBtn = document.getElementById("copy-email-btn");
+      var quickForm = document.getElementById("quick-contact-form");
+      var quickStatus = document.getElementById("quick-status");
+      var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
       function syncThemeIcon() {
         var isDark = document.documentElement.classList.contains("dark");
@@ -340,7 +448,13 @@
       }
 
       window.addEventListener("scroll", function () {
-        if (nav) nav.classList.toggle("is-scrolled", window.scrollY > 16);
+        var y = window.scrollY;
+        if (nav) nav.classList.toggle("is-scrolled", y > 16);
+        if (progress) {
+          var max = document.documentElement.scrollHeight - window.innerHeight;
+          var ratio = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
+          progress.style.transform = "scaleX(" + ratio + ")";
+        }
       }, { passive: true });
 
       if (burger && drawer) {
@@ -356,7 +470,7 @@
         });
       }
 
-      if (dynEl && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      if (dynEl && !reducedMotion) {
         var roles = [
           { text: "un créatif.", gold: false, delay: 220 },
           { text: "un designer.", gold: false, delay: 220 },
@@ -377,6 +491,94 @@
           }, 55);
         }
         setTimeout(nextRole, 2200);
+      }
+
+      if (topoEl && !reducedMotion) {
+        document.getElementById("about").addEventListener("mousemove", function (e) {
+          var x = (e.clientX / window.innerWidth - 0.5) * -14;
+          var y = (e.clientY / window.innerHeight - 0.5) * -14;
+          topoEl.style.transform = "translate(" + x.toFixed(1) + "px, " + y.toFixed(1) + "px)";
+        }, { passive: true });
+      }
+
+      var reveals = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window && !reducedMotion) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        reveals.forEach(function (el) { io.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add("is-visible"); });
+      }
+
+      var navLinks = document.querySelectorAll(".nav-links a");
+      var sections = document.querySelectorAll("main > section[id]");
+      if ("IntersectionObserver" in window && navLinks.length && sections.length) {
+        var spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var id = entry.target.id;
+              navLinks.forEach(function (a) {
+                a.classList.toggle("active", a.getAttribute("href") === "#" + id);
+              });
+            }
+          });
+        }, { rootMargin: "-35% 0px -55% 0px" });
+        sections.forEach(function (s) { spy.observe(s); });
+      }
+
+      fetch("https://api.github.com/users/Katsun1236")
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (u) {
+          var el = document.getElementById("gh-repos");
+          if (u && typeof u.public_repos === "number" && el) {
+            el.textContent = String(u.public_repos);
+          }
+        })
+        .catch(function () {});
+
+      if (copyBtn) {
+        copyBtn.addEventListener("click", function () {
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText("contact@b-impact.be").then(function () {
+              copyBtn.textContent = "Copié ✓";
+              setTimeout(function () { copyBtn.textContent = "Copier"; }, 2000);
+            });
+          }
+        });
+      }
+
+      if (quickForm) {
+        quickForm.addEventListener("submit", async function (e) {
+          e.preventDefault();
+          var data = {
+            name: quickForm.name.value.trim(),
+            email: quickForm.email.value.trim(),
+            subject: quickForm.subject.value,
+            message: quickForm.message.value.trim()
+          };
+          if (quickStatus) quickStatus.textContent = "Envoi en cours...";
+          try {
+            var res = await fetch("/api/contact", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(data)
+            });
+            if (res.ok) {
+              if (quickStatus) quickStatus.textContent = "Message envoyé ! Réponse sous 24 à 48h.";
+              quickForm.reset();
+              return;
+            }
+          } catch (_) {}
+          var mailto = "mailto:contact@b-impact.be?subject=" + encodeURIComponent("[" + data.subject + "] " + data.name) + "&body=" + encodeURIComponent("De: " + data.name + " (" + data.email + ")\n\n" + data.message);
+          window.location.href = mailto;
+          if (quickStatus) quickStatus.textContent = "Ouverture de votre messagerie vers contact@b-impact.be.";
+        });
       }
     })();
   </script>
